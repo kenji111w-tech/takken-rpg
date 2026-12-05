@@ -54,6 +54,161 @@
     "K1-SAIKOKU",
     "K1-SAJUTSU"
    ]
+  },
+  {
+   "id": "K-05",
+   "subject": "権利関係",
+   "area": "市場の法律相談所",
+   "item": "代理の基本",
+   "kid_prefixes": [
+    "K2-FUKUDAIRI",
+    "K2-KENMEI",
+    "K2-SEIGEN",
+    "K2-SHOMETSU",
+    "K2-SOHO"
+   ]
+  },
+  {
+   "id": "K-06",
+   "subject": "権利関係",
+   "area": "市場の法律相談所",
+   "item": "無権代理・表見代理",
+   "kid_prefixes": [
+    "K2-HYOKEN",
+    "K2-MUKEN",
+    "K2-SAIKOKU",
+    "K2-SEKININ",
+    "K2-TORIKESHI",
+    "K2-TSUININ"
+   ]
+  },
+  {
+   "id": "K-07",
+   "subject": "権利関係",
+   "area": "市場の法律相談所",
+   "item": "取得時効・消滅時効",
+   "kid_prefixes": [
+    "K2-KISANBI",
+    "K2-SHOKEI",
+    "K2-SHOMETSUJIKO",
+    "K2-SHUTOKU"
+   ]
+  },
+  {
+   "id": "K-08",
+   "subject": "権利関係",
+   "area": "市場の法律相談所",
+   "item": "時効の完成猶予・更新・援用",
+   "kid_prefixes": [
+    "K2-ENYO",
+    "K2-HOKI",
+    "K2-KYOGI",
+    "K2-SAIBAN",
+    "K2-SAIKOKUYUYO",
+    "K2-SHONIN"
+   ]
+  },
+  {
+   "id": "K-09",
+   "subject": "権利関係",
+   "area": "登記所前の相談窓口",
+   "item": "物権変動と対抗要件",
+   "kid_prefixes": [
+    "K3-AKUI",
+    "K3-HAISHIN",
+    "K3-ISHI",
+    "K3-NIJU"
+   ]
+  },
+  {
+   "id": "K-10",
+   "subject": "権利関係",
+   "area": "登記所前の相談窓口",
+   "item": "取消し・解除・時効・相続と登記",
+   "kid_prefixes": [
+    "K3-BUNKATSU",
+    "K3-JIKOGO",
+    "K3-JIKOMAE",
+    "K3-KAIJO",
+    "K3-SOZOKU",
+    "K3-TORIKESHI"
+   ]
+  },
+  {
+   "id": "K-11",
+   "subject": "権利関係",
+   "area": "登記所前の相談窓口",
+   "item": "不動産登記のしくみ",
+   "kid_prefixes": [
+    "K3-HOZON",
+    "K3-HYODAI",
+    "K3-KYODO",
+    "K3-SHOKKEN",
+    "K3-TANDOKU"
+   ]
+  },
+  {
+   "id": "K-12",
+   "subject": "権利関係",
+   "area": "登記所前の相談窓口",
+   "item": "相続登記・仮登記",
+   "kid_prefixes": [
+    "K3-JUSHO",
+    "K3-KARI",
+    "K3-KARITANDOKU",
+    "K3-SHIKIBETSU",
+    "K3-SOZOKUTOKI"
+   ]
+  },
+  {
+   "id": "K-13",
+   "subject": "権利関係",
+   "area": "銀行通りの相談デスク",
+   "item": "抵当権の効力",
+   "kid_prefixes": [
+    "K4-DAII",
+    "K4-FUKA",
+    "K4-JUNI",
+    "K4-KAJITSU",
+    "K4-NINEN"
+   ]
+  },
+  {
+   "id": "K-14",
+   "subject": "権利関係",
+   "area": "銀行通りの相談デスク",
+   "item": "法定地上権・抵当権消滅請求",
+   "kid_prefixes": [
+    "K4-HOTEI",
+    "K4-SHOMETSU",
+    "K4-YUYO"
+   ]
+  },
+  {
+   "id": "K-15",
+   "subject": "権利関係",
+   "area": "銀行通りの相談デスク",
+   "item": "根抵当権",
+   "kid_prefixes": [
+    "K4-HENKO",
+    "K4-KAKUTEI",
+    "K4-KYOKUDO",
+    "K4-ZUIHAN"
+   ]
+  },
+  {
+   "id": "K-16",
+   "subject": "権利関係",
+   "area": "銀行通りの相談デスク",
+   "item": "保証・連帯債務",
+   "kid_prefixes": [
+    "K4-JIKOHO",
+    "K4-KOBEN",
+    "K4-KYUSHO",
+    "K4-RENTAIHO",
+    "K4-RENTAISAI",
+    "K4-SHOMEN"
+   ]
   }
  ]
 }
