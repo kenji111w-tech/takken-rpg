@@ -907,6 +907,153 @@
     "H3-KUMIAI",
     "H3-SEISAN"
    ]
+  },
+  {
+   "id": "Z-01",
+   "subject": "税・その他",
+   "area": "税務署前の信用金庫",
+   "item": "不動産取得税",
+   "kid_prefixes": [
+    "Z1-SHUTOKU-HIKAZEI",
+    "Z1-SHUTOKU-JUTAKU",
+    "Z1-SHUTOKU-MENZEI",
+    "Z1-SHUTOKU-SHUTAI",
+    "Z1-SHUTOKU-ZEIRITSU"
+   ]
+  },
+  {
+   "id": "Z-02",
+   "subject": "税・その他",
+   "area": "税務署前の信用金庫",
+   "item": "固定資産税",
+   "kid_prefixes": [
+    "Z1-KOTEI-1GATSU",
+    "Z1-KOTEI-JURAN",
+    "Z1-KOTEI-JUTAKUYOCHI",
+    "Z1-KOTEI-MENZEI",
+    "Z1-KOTEI-SHINCHIKU",
+    "Z1-KOTEI-SHUTAI",
+    "Z1-KOTEI-ZEIRITSU"
+   ]
+  },
+  {
+   "id": "Z-03",
+   "subject": "税・その他",
+   "area": "税務署前の信用金庫",
+   "item": "登録免許税と印紙税",
+   "kid_prefixes": [
+    "Z1-INSHI-KATAI",
+    "Z1-INSHI-KINGAKU",
+    "Z1-INSHI-KUNI",
+    "Z1-INSHI-SHOHIZEI",
+    "Z1-INSHI-UTSUSHI",
+    "Z1-TOROKU-JUTAKU",
+    "Z1-TOROKU-ZEIRITSU"
+   ]
+  },
+  {
+   "id": "Z-04",
+   "subject": "税・その他",
+   "area": "税務署前の信用金庫",
+   "item": "譲渡所得の特例",
+   "kid_prefixes": [
+    "Z1-JOTO-3000",
+    "Z1-JOTO-CHOFUKU",
+    "Z1-JOTO-KAIKAE",
+    "Z1-JOTO-KEIGEN"
+   ]
+  },
+  {
+   "id": "Z-05",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "地価公示と鑑定評価",
+   "kid_prefixes": [
+    "Z2-KANTEI-HOSHIKI",
+    "Z2-KANTEI-SHURUI",
+    "Z2-KOJI-KANTEISHI",
+    "Z2-KOJI-SEIJO",
+    "Z2-KOJI-SHIHYO",
+    "Z2-KOJI-SHUTAI"
+   ]
+  },
+  {
+   "id": "Z-06",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "住宅金融支援機構と統計",
+   "kid_prefixes": [
+    "Z2-KIKO-CHOKUSETSU",
+    "Z2-KIKO-DANSHIN",
+    "Z2-KIKO-SHOKEN",
+    "Z2-TOKEI-CHAKKO",
+    "Z2-TOKEI-KOJI"
+   ]
+  },
+  {
+   "id": "Z-07",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "景表法と表示規約",
+   "kid_prefixes": [
+    "Z2-KEIHYO-HOU",
+    "Z2-KEIHYO-NIJU",
+    "Z2-KEIHYO-OTORI",
+    "Z2-KEIHYO-SHINCHIKU",
+    "Z2-KEIHYO-TOHO",
+    "Z2-KEIHYO-YOGO"
+   ]
+  },
+  {
+   "id": "Z-08",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "土地と建物",
+   "kid_prefixes": [
+    "Z2-TATEMONO-KISO",
+    "Z2-TATEMONO-MENSHIN",
+    "Z2-TATEMONO-MOKUZO",
+    "Z2-TATEMONO-RC",
+    "Z2-TOCHI-BIKOCHI",
+    "Z2-TOCHI-SENJOCHI",
+    "Z2-TOCHI-TEICHI"
+   ]
+  },
+  {
+   "id": "Z-09",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "物権変動と対抗要件",
+   "kid_prefixes": [
+    "Z2-BOSS-NIJU"
+   ]
+  },
+  {
+   "id": "Z-10",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "手付・損害賠償の予定",
+   "kid_prefixes": [
+    "Z2-BOSS-TETSUKE"
+   ]
+  },
+  {
+   "id": "Z-11",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "監督処分と罰則",
+   "kid_prefixes": [
+    "Z2-BOSS-CHOMON"
+   ]
+  },
+  {
+   "id": "Z-12",
+   "subject": "税・その他",
+   "area": "黒鍵商事本社前の公民館",
+   "item": "農地法",
+   "kid_prefixes": [
+    "Z2-BOSS-NOCHI"
+   ]
   }
  ]
 }
