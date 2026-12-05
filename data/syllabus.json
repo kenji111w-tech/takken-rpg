@@ -209,6 +209,171 @@
     "K4-RENTAISAI",
     "K4-SHOMEN"
    ]
+  },
+  {
+   "id": "K-17",
+   "subject": "権利関係",
+   "area": "裏通りの相談テーブル",
+   "item": "債務不履行",
+   "kid_prefixes": [
+    "K5-CHIEN",
+    "K5-KINSEN",
+    "K5-SONGAI",
+    "K5-TOKUBETSU",
+    "K5-YOTEI"
+   ]
+  },
+  {
+   "id": "K-18",
+   "subject": "権利関係",
+   "area": "裏通りの相談テーブル",
+   "item": "契約の解除",
+   "kid_prefixes": [
+    "K5-DOJI",
+    "K5-FUKABUN",
+    "K5-KAIJOKO",
+    "K5-KIKISEKI",
+    "K5-MUSAIKOKU",
+    "K5-SAIKOKU",
+    "K5-TEKKAI"
+   ]
+  },
+  {
+   "id": "K-19",
+   "subject": "権利関係",
+   "area": "裏通りの相談テーブル",
+   "item": "同時履行・危険負担・手付",
+   "kid_prefixes": [
+    "K5-DOJI",
+    "K5-IKEN",
+    "K5-KIKEN",
+    "K5-TETSUKE"
+   ]
+  },
+  {
+   "id": "K-20",
+   "subject": "権利関係",
+   "area": "裏通りの相談テーブル",
+   "item": "契約不適合・請負・委任",
+   "kid_prefixes": [
+    "K5-GENGAKU",
+    "K5-ININ",
+    "K5-TOKUYAKU",
+    "K5-TSUCHI",
+    "K5-TSUIKAN",
+    "K5-UKEOI"
+   ]
+  },
+  {
+   "id": "K-21",
+   "subject": "権利関係",
+   "area": "アパート街の相談窓口",
+   "item": "賃貸借の基本",
+   "kid_prefixes": [
+    "K6-GENJO",
+    "K6-HIYO",
+    "K6-JISHUZEN",
+    "K6-KIKAN",
+    "K6-SHUZEN"
+   ]
+  },
+  {
+   "id": "K-22",
+   "subject": "権利関係",
+   "area": "アパート街の相談窓口",
+   "item": "転貸・敷金・対抗",
+   "kid_prefixes": [
+    "K6-HAISHIN",
+    "K6-JOTO",
+    "K6-MUDAN",
+    "K6-SHIKIKIN",
+    "K6-TENSHAKU"
+   ]
+  },
+  {
+   "id": "K-23",
+   "subject": "権利関係",
+   "area": "アパート街の相談窓口",
+   "item": "借地",
+   "kid_prefixes": [
+    "K6-KAITORI",
+    "K6-SKIKAN",
+    "K6-SKOSHIN",
+    "K6-STAIKO",
+    "K6-TEIKI"
+   ]
+  },
+  {
+   "id": "K-24",
+   "subject": "権利関係",
+   "area": "アパート街の相談窓口",
+   "item": "借家",
+   "kid_prefixes": [
+    "K6-1NEN",
+    "K6-KYOZETSU",
+    "K6-SEITO",
+    "K6-TEIKISHAKUYA",
+    "K6-YTAIKO",
+    "K6-ZOSAKU"
+   ]
+  },
+  {
+   "id": "K-25",
+   "subject": "権利関係",
+   "area": "お寺の前の相談所",
+   "item": "相続人と相続分",
+   "kid_prefixes": [
+    "K7-BUN",
+    "K7-DAISHU",
+    "K7-GENTEI",
+    "K7-HOKI",
+    "K7-SHONIN"
+   ]
+  },
+  {
+   "id": "K-26",
+   "subject": "権利関係",
+   "area": "お寺の前の相談所",
+   "item": "遺言・遺留分",
+   "kid_prefixes": [
+    "K7-HOSHIKI",
+    "K7-IRYU",
+    "K7-IRYU2",
+    "K7-KENNIN",
+    "K7-KYOJU",
+    "K7-TEKKAI"
+   ]
+  },
+  {
+   "id": "K-27",
+   "subject": "権利関係",
+   "area": "お寺の前の相談所",
+   "item": "共有・区分所有",
+   "kid_prefixes": [
+    "K7-BUNKATSU",
+    "K7-HENKO",
+    "K7-HOZON",
+    "K7-KANRI",
+    "K7-KANRISHA",
+    "K7-KETSUGI",
+    "K7-MOCHIBUN",
+    "K7-SHUKAI",
+    "K7-TATEKAE"
+   ]
+  },
+  {
+   "id": "K-28",
+   "subject": "権利関係",
+   "area": "お寺の前の相談所",
+   "item": "不法行為",
+   "kid_prefixes": [
+    "K7-JIKO",
+    "K7-JIKO2",
+    "K7-KASHITSU",
+    "K7-KOSAKU",
+    "K7-KYUSHO",
+    "K7-SHIYOSHA"
+   ]
   }
  ]
 }
