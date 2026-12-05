@@ -113,6 +113,16 @@ export function runExam(layer, qs, form, resume = null) {
 
 export async function showResult(r, qById, where = null, areaOf = null) {
   const lines = [`【採点結果】${r.form}${r.timeUp ? '（時間切れ）' : ''}`];
+  // 合計点だけで判定する試験（宅建）：科目ごとの最低ラインがない
+  if (CONF.minCorrect && !Object.values(CONF.minCorrect).some(n => n > 0) && CONF.totalRate && r.tot) {
+    for (const [sj, v] of Object.entries(r.by)) lines.push(`${sj}：${v.ok}／${v.n}問（${Math.round(v.ok / v.n * 100)}%）`);
+    const need = Math.ceil(r.tot[1] * CONF.totalRate - 1e-9);
+    lines.push(`合計：${r.tot[0]}／${r.tot[1]}点`);
+    lines.push(r.pass ? `判定：合格の目安（${need}点）に届きました！ 本当の合格点は毎年変わるので、さらに上をめざしましょう。` : `判定：合格の目安（${need}点）まで、あと${need - r.tot[0]}点。本当の合格点は毎年変わります（過去10年は33〜38点）。`);
+    lines.push(`かかった時間：${fmtMin(r.ms / 1e3)}`);
+    if (r.first) { const rc = recommend(); lines.push(rc.ok ? '初見模試を3回連続、どの科目も80%以上。推奨条件を満たしました。本番に挑戦しましょう！' : `推奨条件（初見模試3回連続・各科目80%以上）：直近${rc.n}回分で判定中。`); }
+    await say(lines);
+  } else {
   for (const [sj, v] of Object.entries(r.by)) { const p = Math.round(v.ok / v.n * 100); lines.push(`${sj}：${v.ok}／${v.n}問（${p}%）${subjOk(sj, v) ? (CONF.minCorrect ? '　最低ライン到達' : '　合格ライン到達') : '　あと' + (CONF.minCorrect ? (CONF.minCorrect[sj] || 0) - v.ok : Math.ceil(v.n * CONF.passRate - 1e-9) - v.ok) + '問'}`); }
   const pr = Math.round(CONF.passRate * 100), trr = Math.round(CONF.totalRate * 100);
   if (CONF.totalRate && r.tot) lines.push(`合計：${r.tot[0]}／${r.tot[1]}点（${Math.round(r.tot[0] / Math.max(1, r.tot[1]) * 100)}%）${r.tot[0] / Math.max(1, r.tot[1]) >= CONF.totalRate ? '　合格ライン到達' : `　合格ラインは${trr}%`}`);
@@ -120,6 +130,7 @@ export async function showResult(r, qById, where = null, areaOf = null) {
   lines.push(`かかった時間：${fmtMin(r.ms / 1e3)}`);
   if (r.first) { const rc = recommend(); lines.push(rc.ok ? '初見模試を3回連続、どの科目も80%以上。推奨条件を満たしました。本番に挑戦しましょう！' : `推奨条件（初見模試3回連続・各科目80%以上）：直近${rc.n}回分で判定中。`); }
   await say(lines);
+  }
   if (areaOf && r.ids) { // 分野別：合格ラインに届かなかった分野
     const ar = {}; r.ids.forEach((id, i) => { const q = qById[id], k = `${q.subject}／${areaOf(q.knowledge_id)}`; (ar[k] = ar[k] || { n: 0, ok: 0 }).n++; if (r.ok[i]) ar[k].ok++; });
     const weak = Object.entries(ar).filter(([, v]) => v.ok / v.n < CONF.passRate).sort((a, b) => a[1].ok / a[1].n - b[1].ok / b[1].n);

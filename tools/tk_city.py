@@ -29,7 +29,7 @@ def build():
     # 林（決まった模様）
     for y in range(1, H - 1):
         for x in range(1, W - 1):
-            if (x * 7 + y * 11) % 9 == 0: g[y][x] = 'T'
+            if (x * 7 + y * 11) % 13 == 0: g[y][x] = 'T'
     for x in range(W): g[RIVER_Y][x] = '~'
     def line(a, b):
         (x0, y0), (x1, y1) = a, b
@@ -41,10 +41,15 @@ def build():
     for r in ROADS:
         for a, b in zip(r, r[1:]):
             for x, y in line(a, b): g[y][x] = 'B' if g[y][x] == '~' else '='
+    # 道ぞいに家（R：通れない建物）を建てて、町らしくする
+    for y in range(2, H - 2):
+        for x in range(2, W - 2):
+            if g[y][x] == '.' and (x * 3 + y * 5) % 4 == 0 and any(g[y + b][x + a] == '=' for a, b in ((1, 0), (-1, 0), (0, 1), (0, -1))):
+                g[y][x] = 'R'
     for x, y in list(CITY.values()) + REST:
         for dx in (-1, 0, 1):
             for dy in (-1, 0, 1):
-                if g[y + dy][x + dx] == 'T': g[y + dy][x + dx] = '.'
+                if g[y + dy][x + dx] in 'TR': g[y + dy][x + dx] = '.'
     return g
 
 
