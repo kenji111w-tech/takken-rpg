@@ -533,6 +533,214 @@
     "G3-NINSHO",
     "G3-SOSHITSU"
    ]
+  },
+  {
+   "id": "G-13",
+   "subject": "宅建業法",
+   "area": "モデルハウスの展示場",
+   "item": "媒介契約",
+   "kid_prefixes": [
+    "G4-BAI-IKEN",
+    "G4-BAI-KIKAN",
+    "G4-BAI-KOSHIN",
+    "G4-BAI-SHOMEN",
+    "G4-BAI-SHURUI"
+   ]
+  },
+  {
+   "id": "G-14",
+   "subject": "宅建業法",
+   "area": "モデルハウスの展示場",
+   "item": "指定流通機構と報告",
+   "kid_prefixes": [
+    "G4-HOKOKU",
+    "G4-MOSHIKOMI",
+    "G4-REINS",
+    "G4-TOKUYAKU"
+   ]
+  },
+  {
+   "id": "G-15",
+   "subject": "宅建業法",
+   "area": "モデルハウスの展示場",
+   "item": "広告の規制",
+   "kid_prefixes": [
+    "G4-KEIYAKU-JIKI",
+    "G4-KODAI",
+    "G4-KOKOKU-JIKI",
+    "G4-TAIYO"
+   ]
+  },
+  {
+   "id": "G-16",
+   "subject": "宅建業法",
+   "area": "モデルハウスの展示場",
+   "item": "業務上の規制",
+   "kid_prefixes": [
+    "G4-ANNAI",
+    "G4-CHOBO",
+    "G4-DANTEI",
+    "G4-HIMITSU",
+    "G4-HYOSHIKI",
+    "G4-JUGYOSHA",
+    "G4-TETSUKE-KASHI"
+   ]
+  },
+  {
+   "id": "G-17",
+   "subject": "宅建業法",
+   "area": "マンション街の管理事務所",
+   "item": "重説のきほん",
+   "kid_prefixes": [
+    "G5-AITE",
+    "G5-DARE",
+    "G5-GYOSHAKAN",
+    "G5-ITSU",
+    "G5-TEIJI"
+   ]
+  },
+  {
+   "id": "G-18",
+   "subject": "宅建業法",
+   "area": "マンション街の管理事務所",
+   "item": "物件に関する説明事項",
+   "kid_prefixes": [
+    "G5-INFRA",
+    "G5-KIZON",
+    "G5-MIKANSEI",
+    "G5-SAIGAI",
+    "G5-SEKIMEN",
+    "G5-SHIDO",
+    "G5-TOKI"
+   ]
+  },
+  {
+   "id": "G-19",
+   "subject": "宅建業法",
+   "area": "マンション街の管理事務所",
+   "item": "取引条件の説明事項",
+   "kid_prefixes": [
+    "G5-AZUKARI",
+    "G5-DAIKIN-NAI",
+    "G5-FUTEKIGO",
+    "G5-KAPPU",
+    "G5-KINSEN",
+    "G5-LOAN"
+   ]
+  },
+  {
+   "id": "G-20",
+   "subject": "宅建業法",
+   "area": "マンション街の管理事務所",
+   "item": "区分所有・貸借・IT重説",
+   "kid_prefixes": [
+    "G5-CHINTAI",
+    "G5-DENJI",
+    "G5-IT",
+    "G5-KUBUN",
+    "G5-KYOTAKU"
+   ]
+  },
+  {
+   "id": "G-21",
+   "subject": "宅建業法",
+   "area": "新築分譲地の現地案内所",
+   "item": "37条書面",
+   "kid_prefixes": [
+    "G6-37-AITE",
+    "G6-37-CHINTAI",
+    "G6-37-GYOSHA",
+    "G6-37-HITSU",
+    "G6-37-KIMEI",
+    "G6-37-NINI"
+   ]
+  },
+  {
+   "id": "G-22",
+   "subject": "宅建業法",
+   "area": "新築分譲地の現地案内所",
+   "item": "クーリングオフ",
+   "kid_prefixes": [
+    "G6-CO-BASHO",
+    "G6-CO-KOKA",
+    "G6-CO-OWARI",
+    "G6-HACHI"
+   ]
+  },
+  {
+   "id": "G-23",
+   "subject": "宅建業法",
+   "area": "新築分譲地の現地案内所",
+   "item": "手付・損害賠償の予定",
+   "kid_prefixes": [
+    "G6-SONGAI",
+    "G6-TANIN",
+    "G6-TETSUKE",
+    "G6-TETSUKE-KAIJO"
+   ]
+  },
+  {
+   "id": "G-24",
+   "subject": "宅建業法",
+   "area": "新築分譲地の現地案内所",
+   "item": "手付金等の保全と特約",
+   "kid_prefixes": [
+    "G6-FUTEKIGO",
+    "G6-HOZEN",
+    "G6-KAPPU",
+    "G6-RYUHO"
+   ]
+  },
+  {
+   "id": "G-25",
+   "subject": "宅建業法",
+   "area": "市役所前の不動産相談窓口",
+   "item": "売買の報酬",
+   "kid_prefixes": [
+    "G7-BAIBAI-KEISAN",
+    "G7-DAIRI",
+    "G7-HOSHU-KIHON"
+   ]
+  },
+  {
+   "id": "G-26",
+   "subject": "宅建業法",
+   "area": "市役所前の不動産相談窓口",
+   "item": "貸借の報酬と特例",
+   "kid_prefixes": [
+    "G7-CHINTAI",
+    "G7-CHOKI",
+    "G7-KENRIKIN",
+    "G7-KOKOKU",
+    "G7-KUIE"
+   ]
+  },
+  {
+   "id": "G-27",
+   "subject": "宅建業法",
+   "area": "市役所前の不動産相談窓口",
+   "item": "監督処分と罰則",
+   "kid_prefixes": [
+    "G7-BASSOKU",
+    "G7-CHOMON",
+    "G7-KOKOKU-SHOBUN",
+    "G7-TEISHI",
+    "G7-TORIKESHI"
+   ]
+  },
+  {
+   "id": "G-28",
+   "subject": "宅建業法",
+   "area": "市役所前の不動産相談窓口",
+   "item": "住宅瑕疵担保履行法",
+   "kid_prefixes": [
+    "G7-HOKEN",
+    "G7-KAKUHO-GIMU",
+    "G7-KIJUNBI",
+    "G7-KYOTAKU-SETSUMEI",
+    "G7-SEIGEN",
+    "G7-TODOKEDE"
+   ]
   }
  ]
 }
