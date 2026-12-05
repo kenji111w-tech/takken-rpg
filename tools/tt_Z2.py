@@ -114,7 +114,7 @@ ENEMY('otorichirashi', 'オトリチラシ', '景表法と表示規約', '「徒
       art=dict(b='doc', c='#c05a5a', m='smug', p=['sweat']))
 ENEMY('jibanyurumi', 'ジバンユルミ', '土地と建物', '旧河道の上でぐにゃぐにゃとゆれる、どろの魔物', tags=['液状化', '免震'],
       art=dict(b='blob', c='#7a6a5a', m='o', p=['sweat']))
-ENEMY('kurokagi', 'クロカギ社長', '宅建のすべて', '黒鍵商事の社長。黒い鍵束で、町じゅうの家の扉を開けようとする', boss=True, tags=['黒鍵', '社長'],
+ENEMY('kurokagi', 'クロカギ社長', '4分野の総まとめ（権利・業法・制限・税）', '黒鍵商事の社長。黒い鍵束で、町じゅうの家の扉を開けようとする', boss=True, tags=['黒鍵', '社長'],
       art=dict(b='ghost', c='#1c1c24', m='smug', p=['smoke', 'horn']))
 
 # ===== ステージ1：地価公示と鑑定評価 =====

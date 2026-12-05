@@ -170,6 +170,11 @@ def build():
     # 町ごとに docs/FACTS.md（公式資料で確認した事実）と照合したら REVIEWED に入れる
     for q in Q:
         if q['town'] in REVIEWED: q.update(review_status='verified', checked_by='Claude（docs/FACTS.md の公式資料と照合）', checked_date='2026-12-05')
+    # 場面問題（3択）の選択肢の書き出し「その通り、」「そうだ、」「いや、」は答えの手がかりになるので取る
+    import re as _re2
+    for q in Q:
+        if q['kind'] == 'situation':
+            q['choices'] = [(_re2.sub(r'^(その通り|そのとおり|そうだ|いや)[、。！,]\s*', '', c) or c) for c in q['choices']]
     json.dump({'data_version': C.DV, 'questions': Q}, open(os.path.join(H, '..', 'data', 'questions.json'), 'w'), ensure_ascii=False, indent=1)
     print('maps', len(maps), 'stages', len(stages), 'enemies', len(enemies), 'questions', len(Q))
 

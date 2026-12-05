@@ -121,7 +121,7 @@ export async function showResult(r, qById, where = null, areaOf = null) {
     lines.push(r.pass ? `判定：合格の目安（${need}点）に届きました！ 本当の合格点は毎年変わるので、さらに上をめざしましょう。` : `判定：合格の目安（${need}点）まで、あと${need - r.tot[0]}点。本当の合格点は毎年変わります（過去10年は33〜38点）。`);
     lines.push(`かかった時間：${fmtMin(r.ms / 1e3)}`);
     if (r.first) { const rc = recommend(); lines.push(rc.ok ? '初見模試を3回連続、どの科目も80%以上。推奨条件を満たしました。本番に挑戦しましょう！' : `推奨条件（初見模試3回連続・各科目80%以上）：直近${rc.n}回分で判定中。`); }
-    await say(lines);
+    await say([lines.slice(0, 6).join('\n'), lines.slice(6).join('\n')].filter(Boolean)); // 1ページにまとめて、タップの回数をへらす
   } else {
   for (const [sj, v] of Object.entries(r.by)) { const p = Math.round(v.ok / v.n * 100); lines.push(`${sj}：${v.ok}／${v.n}問（${p}%）${subjOk(sj, v) ? (CONF.minCorrect ? '　最低ライン到達' : '　合格ライン到達') : '　あと' + (CONF.minCorrect ? (CONF.minCorrect[sj] || 0) - v.ok : Math.ceil(v.n * CONF.passRate - 1e-9) - v.ok) + '問'}`); }
   const pr = Math.round(CONF.passRate * 100), trr = Math.round(CONF.totalRate * 100);
@@ -139,7 +139,7 @@ export async function showResult(r, qById, where = null, areaOf = null) {
   if (r.wrong.length && where) { // 次に学ぶ場所：まちがえた知識を教えている場所を、多い順に
     const cnt = {}; for (const w of r.wrong) { const p = where(qById[w.id].knowledge_id); if (p) cnt[p] = (cnt[p] || 0) + 1; }
     const top = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 5);
-    if (top.length) await say(['【次に復習するとよい場所】'].concat(top.map(([p, n]) => `${p}（${n}問）`)).concat(['冒険の「にがて」や宿屋の手紙でも、まちがえた知識を復習できます。']));
+    if (top.length) await say(['【次に復習するとよい場所】'].concat(top.map(([p, n]) => `${p}（${n}問）`)).concat(['冒険の「にがて」や休憩所のメモでも、まちがえた知識を復習できます。']));
   }
   if (!r.wrong.length) return;
   const v = await choose(`まちがえた問題（${r.wrong.length}問）を見直しますか？`, [{ label: '見直す', value: 1 }, { label: 'あとで', value: 0 }], { cancel: false });
