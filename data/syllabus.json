@@ -1,0 +1,59 @@
+{
+ "items": [
+  {
+   "id": "K-01",
+   "subject": "権利関係",
+   "area": "ひだまり不動産と駅前商店街",
+   "item": "心裡留保・虚偽表示",
+   "kid_prefixes": [
+    "K1-KYOGI-3RD",
+    "K1-KYOGI-MUKO",
+    "K1-SHINRI-3RD",
+    "K1-SHINRI-MUKO",
+    "K1-SHINRI-YUKO",
+    "K1-ZENI"
+   ]
+  },
+  {
+   "id": "K-02",
+   "subject": "権利関係",
+   "area": "ひだまり不動産と駅前商店街",
+   "item": "錯誤",
+   "kid_prefixes": [
+    "K1-SAKUGO-3RD",
+    "K1-SAKUGO-HYOJI",
+    "K1-SAKUGO-JUKA",
+    "K1-SAKUGO-KISO",
+    "K1-SAKUGO-TORI"
+   ]
+  },
+  {
+   "id": "K-03",
+   "subject": "権利関係",
+   "area": "ひだまり不動産と駅前商店街",
+   "item": "詐欺・強迫",
+   "kid_prefixes": [
+    "K1-KYOHAKU-3RD",
+    "K1-SAGI-3RD",
+    "K1-SAGI-DAISAN",
+    "K1-SAGI-TORI",
+    "K1-TORI-JIKO"
+   ]
+  },
+  {
+   "id": "K-04",
+   "subject": "権利関係",
+   "area": "ひだまり不動産と駅前商店街",
+   "item": "制限行為能力者",
+   "kid_prefixes": [
+    "K1-HOSA",
+    "K1-KOKEN",
+    "K1-MISEI-18",
+    "K1-MISEI-DOI",
+    "K1-MISEI-REIGAI",
+    "K1-SAIKOKU",
+    "K1-SAJUTSU"
+   ]
+  }
+ ]
+}

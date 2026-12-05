@@ -1,0 +1,14 @@
+{
+ "name": "宅建RPG ～ひだまり不動産～",
+ "short_name": "宅建RPG",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#101020",
+ "theme_color": "#101020",
+ "icons": [
+  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"}
+ ]
+}
