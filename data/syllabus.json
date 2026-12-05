@@ -374,6 +374,165 @@
     "K7-KYUSHO",
     "K7-SHIYOSHA"
    ]
+  },
+  {
+   "id": "G-01",
+   "subject": "宅建業法",
+   "area": "ひだまり不動産の店先",
+   "item": "宅建業の定義",
+   "kid_prefixes": [
+    "G1-GYO",
+    "G1-MUMENKYO",
+    "G1-TAKUCHI-MOKUTEKI",
+    "G1-TAKUCHI-YOTO",
+    "G1-TATEMONO",
+    "G1-TORIHIKI"
+   ]
+  },
+  {
+   "id": "G-02",
+   "subject": "宅建業法",
+   "area": "ひだまり不動産の店先",
+   "item": "免許の種類と更新",
+   "kid_prefixes": [
+    "G1-FUYO",
+    "G1-JIMUSHO",
+    "G1-KIKAN",
+    "G1-KOSHIN",
+    "G1-KOSHIN-SHOBUN",
+    "G1-SHURUI"
+   ]
+  },
+  {
+   "id": "G-03",
+   "subject": "宅建業法",
+   "area": "ひだまり不動産の店先",
+   "item": "免許の欠格事由",
+   "kid_prefixes": [
+    "G1-KEKKAKU-BAKKIN",
+    "G1-KEKKAKU-HASAN",
+    "G1-KEKKAKU-HOJIN",
+    "G1-KEKKAKU-KAKEKOMI",
+    "G1-KEKKAKU-KEI",
+    "G1-KEKKAKU-KYOGI",
+    "G1-KEKKAKU-MISEI",
+    "G1-KEKKAKU-TORIKESHI"
+   ]
+  },
+  {
+   "id": "G-04",
+   "subject": "宅建業法",
+   "area": "ひだまり不動産の店先",
+   "item": "届出と名義貸し",
+   "kid_prefixes": [
+    "G1-HAIGYO",
+    "G1-HAIGYO-SHIKKO",
+    "G1-HENKO",
+    "G1-KAE",
+    "G1-MEIBO",
+    "G1-MEIGI",
+    "G1-MINASHI"
+   ]
+  },
+  {
+   "id": "G-05",
+   "subject": "宅建業法",
+   "area": "駅南の講習会場",
+   "item": "試験と登録",
+   "kid_prefixes": [
+    "G2-FUSEI",
+    "G2-TOROKU-KEKKAKU",
+    "G2-TOROKU-SAKI",
+    "G2-TOROKU-YOKEN"
+   ]
+  },
+  {
+   "id": "G-06",
+   "subject": "宅建業法",
+   "area": "駅南の講習会場",
+   "item": "登録の移転と変更",
+   "kid_prefixes": [
+    "G2-HENKO",
+    "G2-ITEN",
+    "G2-SHIBO"
+   ]
+  },
+  {
+   "id": "G-07",
+   "subject": "宅建業法",
+   "area": "駅南の講習会場",
+   "item": "宅建士証",
+   "kid_prefixes": [
+    "G2-SHO-HENNO",
+    "G2-SHO-ITEN",
+    "G2-SHO-KIKAN",
+    "G2-SHO-KOSHU",
+    "G2-SHO-TEIJI",
+    "G2-TEIGI"
+   ]
+  },
+  {
+   "id": "G-08",
+   "subject": "宅建業法",
+   "area": "駅南の講習会場",
+   "item": "宅建士の事務と専任",
+   "kid_prefixes": [
+    "G2-JUSETSU",
+    "G2-KIMEI",
+    "G2-SENNIN",
+    "G2-SENNIN-HOJU",
+    "G2-SENNIN-MINASHI"
+   ]
+  },
+  {
+   "id": "G-09",
+   "subject": "宅建業法",
+   "area": "銀行のとなりの供託所",
+   "item": "営業保証金の供託",
+   "kid_prefixes": [
+    "G3-GAKU",
+    "G3-KAISHI",
+    "G3-KYOTAKUSHO",
+    "G3-SAIKOKU",
+    "G3-YUKA"
+   ]
+  },
+  {
+   "id": "G-10",
+   "subject": "宅建業法",
+   "area": "銀行のとなりの供託所",
+   "item": "新設・移転・還付",
+   "kid_prefixes": [
+    "G3-FUSOKU",
+    "G3-HOKANGAE",
+    "G3-KANPU",
+    "G3-SHINSETSU"
+   ]
+  },
+  {
+   "id": "G-11",
+   "subject": "宅建業法",
+   "area": "銀行のとなりの供託所",
+   "item": "取戻しと保証協会",
+   "kid_prefixes": [
+    "G3-BUNTAN",
+    "G3-KOKOKU",
+    "G3-KYOKAI",
+    "G3-SHAIN-MENJO"
+   ]
+  },
+  {
+   "id": "G-12",
+   "subject": "宅建業法",
+   "area": "銀行のとなりの供託所",
+   "item": "弁済業務",
+   "kid_prefixes": [
+    "G3-BENSAI-KANPU",
+    "G3-JUTO",
+    "G3-KYOKAI-TORIMODOSHI",
+    "G3-NINSHO",
+    "G3-SOSHITSU"
+   ]
   }
  ]
 }
