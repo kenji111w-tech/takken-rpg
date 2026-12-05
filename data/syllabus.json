@@ -741,6 +741,172 @@
     "G7-SEIGEN",
     "G7-TODOKEDE"
    ]
+  },
+  {
+   "id": "H-01",
+   "subject": "法令上の制限",
+   "area": "丘の上の工事事務所",
+   "item": "都市計画区域と区域区分",
+   "kid_prefixes": [
+    "H1-JUN-TOSHI",
+    "H1-KUIKI-KUBUN",
+    "H1-SHIGAI",
+    "H1-TOSHI-KUIKI"
+   ]
+  },
+  {
+   "id": "H-02",
+   "subject": "法令上の制限",
+   "area": "丘の上の工事事務所",
+   "item": "用途地域と地域地区",
+   "kid_prefixes": [
+    "H1-CHIKU-TODOKE",
+    "H1-JUNTOSHI-CHIKU",
+    "H1-KODO",
+    "H1-TOKUBETSU",
+    "H1-YOTO-13",
+    "H1-YOTO-SADAME"
+   ]
+  },
+  {
+   "id": "H-03",
+   "subject": "法令上の制限",
+   "area": "丘の上の工事事務所",
+   "item": "開発許可が要るか",
+   "kid_prefixes": [
+    "H1-KAIHATSU-KYOKA",
+    "H1-KAIHATSU-TEIGI",
+    "H1-KOEKI",
+    "H1-KUIKIGAI",
+    "H1-MENSEKI",
+    "H1-NORIN"
+   ]
+  },
+  {
+   "id": "H-04",
+   "subject": "法令上の制限",
+   "area": "丘の上の工事事務所",
+   "item": "開発許可の手続きと建築制限",
+   "kid_prefixes": [
+    "H1-CHOSEI-KENCHIKU",
+    "H1-DOI",
+    "H1-HENKO",
+    "H1-JIGYO-SEIGEN",
+    "H1-KOKOKU-GO",
+    "H1-KOKOKU-MAE",
+    "H1-TOROKUBO"
+   ]
+  },
+  {
+   "id": "H-05",
+   "subject": "法令上の制限",
+   "area": "建築現場の仮設事務所",
+   "item": "建築確認と単体規定",
+   "kid_prefixes": [
+    "H2-KAKUNIN",
+    "H2-KAKUNIN-KOI",
+    "H2-KENSA",
+    "H2-KISON",
+    "H2-TANTAI",
+    "H2-YOTOHENKO"
+   ]
+  },
+  {
+   "id": "H-06",
+   "subject": "法令上の制限",
+   "area": "建築現場の仮設事務所",
+   "item": "道路と用途制限",
+   "kid_prefixes": [
+    "H2-DOROUCHI",
+    "H2-KAHAN",
+    "H2-NIKO",
+    "H2-SETSUDO",
+    "H2-YOTOSEIGEN"
+   ]
+  },
+  {
+   "id": "H-07",
+   "subject": "法令上の制限",
+   "area": "建築現場の仮設事務所",
+   "item": "建ぺい率と容積率",
+   "kid_prefixes": [
+    "H2-KAJU",
+    "H2-KENPEI-JOGAI",
+    "H2-KENPEI-KASAN",
+    "H2-YOSEKI-DORO",
+    "H2-YOSEKI-KEISAN"
+   ]
+  },
+  {
+   "id": "H-08",
+   "subject": "法令上の制限",
+   "area": "建築現場の仮設事務所",
+   "item": "高さの制限と防火",
+   "kid_prefixes": [
+    "H2-BOKA",
+    "H2-BOKA-MATAGARI",
+    "H2-HIKAGE",
+    "H2-SHASEN",
+    "H2-ZETTAI"
+   ]
+  },
+  {
+   "id": "H-09",
+   "subject": "法令上の制限",
+   "area": "田んぼのあぜ道の休憩小屋",
+   "item": "国土利用計画法",
+   "kid_prefixes": [
+    "H3-ICHIDAN",
+    "H3-JIGO",
+    "H3-JIZEN",
+    "H3-KANKOKU",
+    "H3-MENSEKI"
+   ]
+  },
+  {
+   "id": "H-10",
+   "subject": "法令上の制限",
+   "area": "田んぼのあぜ道の休憩小屋",
+   "item": "農地法",
+   "kid_prefixes": [
+    "H3-CHINTAI",
+    "H3-MUKO",
+    "H3-NOCHI-TEIGI",
+    "H3-NOCHI3",
+    "H3-NOCHI5",
+    "H3-SHIGAI-TOKUREI",
+    "H3-SOZOKU",
+    "H3-TENYO"
+   ]
+  },
+  {
+   "id": "H-11",
+   "subject": "法令上の制限",
+   "area": "田んぼのあぜ道の休憩小屋",
+   "item": "盛土規制法",
+   "kid_prefixes": [
+    "H3-HOZEN",
+    "H3-KIBO",
+    "H3-KISEI-KYOKA",
+    "H3-MORI-TODOKE",
+    "H3-TOKUTEI"
+   ]
+  },
+  {
+   "id": "H-12",
+   "subject": "法令上の制限",
+   "area": "田んぼのあぜ道の休憩小屋",
+   "item": "土地区画整理法",
+   "kid_prefixes": [
+    "H3-HORYUCHI",
+    "H3-KANCHI-KEIKAKU",
+    "H3-KANCHI-KOKA",
+    "H3-KANCHI-SHOBUN",
+    "H3-KARIKANCHI",
+    "H3-KENCHIKU",
+    "H3-KUMIAI",
+    "H3-SEISAN"
+   ]
   }
  ]
 }
