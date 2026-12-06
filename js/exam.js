@@ -25,7 +25,7 @@ export function applyConfig(c) { // data/config/exam.json の内容で上書き�
 // 出題できる問題：習ったステージの五肢択一だけ（教える前に問わない）
 export function examPool(questions, cleared, all = false) {
   const SJ = new Set(Object.values(FORMS).flatMap(f => Object.keys(f.parts)));
-  return questions.filter(q => q.kind === 'mcq5' && !q.call && q.pool === 'practice' && q.topic !== 'identify' && SJ.has(q.subject) &&
+  return questions.filter(q => q.kind === 'mcq5' && !q.call && q.pool === 'practice' && q.topic !== 'identify' && q.topic !== '試験のしくみ' && SJ.has(q.subject) &&
     (all || q.town === 'V0' || cleared[`${q.town}-${q.stage}`]));
 }
 
