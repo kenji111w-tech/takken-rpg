@@ -28,7 +28,7 @@ SK = {
     'K1': ('kagami', 'まことの鏡', 'identify', 'ishihyoji', '意思表示', 'hit'),
     'K2': ('dairi', '代理の印', 'hit', 'jiko', '時効の砂時計', 'guard'),
     'K3': ('toki', '登記の盾', 'guard', 'taiko', '対抗要件', 'hit'),
-    'K4': ('teito', '抵当権', 'hit', 'hosho', '保証', 'heal'),
+    'K4': ('teito', '抵当権', 'hit', 'hoshonin', '保証', 'heal'),
     'K5': ('kaijo', '契約の解除', 'hit', 'futekigo', '契約不適合', 'identify'),
     'K6': ('shakuchi', '借地借家法', 'hit', 'kosin', '更新の約束', 'heal'),
     'K7': ('souzoku', '相続の木', 'hit', 'iryubun', '遺留分', 'guard'),

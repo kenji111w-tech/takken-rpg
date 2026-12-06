@@ -365,7 +365,7 @@ class Game {
     await say([[MN, this.story ? 'それから、仕事に役立つ「メニュー」を使えるようにしておこう。右下のボタンじゃ。' : 'それから、旅に役立つ「メニュー」を使えるようにしておこう。右下のボタンじゃ。']]);
     const v = await choose('メニューの使い方', [{ label: '説明を聞く', value: 'y' }, { label: '知っているので飛ばす', value: 'n', note: '2周目の人など' }], { cancel: false });
     if (v === 'y') await say([
-      [MN, hl('「つよさ」「とくぎ」で仲間の力と技、「ふくろ」で道具・《合言葉帳》・《手がかり帳》が見られる。')],
+      [MN, hl('「つよさ」「とくぎ」で仲間の力と技、「ふくろ」で道具や《合言葉帳》が見られる。')],
       [MN, hl('「きろく」は勉強の成績、「にがて」は苦手な所の練習、「ずかん」は出会った魔物じゃ。')],
       [MN, hl('「せってい」では《音の設定》やバックアップができる。さっそく一度、開いてみなさい。')],
     ]);
@@ -965,9 +965,9 @@ class Game {
     const lateM = id === 'Z3-boss' && this.story; // 最後の章は、ボスのあとの場面を先に見せてから謎の答え
     if (S.boss && M && M.after && !lateM) { s.flags['solved_' + town0] = true; await say(this.lines(M.after)); }
     if (S.boss && id[0] === 'R' && !this.story) return this.fireClear(id);
+    if (S.boss && this.story) { const B = this.story.bossAfter[id]; if (B) { await say(this.lines(B.lines)); if (lateM && M && M.after) { s.flags['solved_' + town0] = true; await say(this.lines(M.after)); } (B.flags || []).forEach(f => s.flags[f] = true); if (B.party) { s.party = B.party.slice(); this.field.setParty ? this.field.setParty(s.party.slice(0, 2)) : (this.field.party = s.party.slice(0, 2)); } if (B.clearReport) await this.clearReport(); if (B.cleared) s.flags.cleared = true; if (B.choice) await this.storyChoice(B.choice); if (B.roll) await this.storyFinale(B); } Sound.bgm(this.mapBgm()); return; }
     if (S.boss && this.story) await this.growthNotice(id);
     { const nm = MINIS.filter(m => m.unlock === id); if (nm.length) { Sound.se('heal'); await say(nm.map(m => `メニューの「あそびば」に、ミニゲーム「${m.name}」が増えた！ ${m.desc}。いつでも遊べる。`)); } }
-    if (S.boss && this.story) { const B = this.story.bossAfter[id]; if (B) { await say(this.lines(B.lines)); if (lateM && M && M.after) { s.flags['solved_' + town0] = true; await say(this.lines(M.after)); } (B.flags || []).forEach(f => s.flags[f] = true); if (B.party) { s.party = B.party.slice(); this.field.setParty ? this.field.setParty(s.party.slice(0, 2)) : (this.field.party = s.party.slice(0, 2)); } if (B.clearReport) await this.clearReport(); if (B.cleared) s.flags.cleared = true; if (B.choice) await this.storyChoice(B.choice); if (B.roll) await this.storyFinale(B); } Sound.bgm(this.mapBgm()); return; }
     if (S.boss && !this.story) { await ({ 'L1-boss': () => this.ending(), 'L2-boss': () => this.ending2(), 'L3-boss': () => this.ending3(), 'D1-boss': () => this.ending4(), 'D2-boss': () => this.ending5(), 'D3-boss': () => this.ending6(), 'P1-boss': () => this.ending7(), 'P2-boss': () => this.ending8(), 'P3-boss': () => this.ending9(), 'P4-boss': () => this.ending10(), 'H1-boss': () => this.ending11(), 'H2-boss': () => this.ending12(), 'H3-boss': () => this.ending13(), 'H4-boss': () => this.ending14(), 'H5-boss': () => this.ending15(), 'H6-boss': () => this.ending16(), 'H7-boss': () => this.ending17(), 'H8-boss': () => this.ending18(), 'F-boss': () => this.finalBoss() })[id](); Sound.bgm(this.mapBgm()); return; } // しんみりした曲などのあとは、その場所の曲にもどす
     // ホアンの確認：そのステージの五肢択一から2問（未出題を優先）
     const done = new Set(Learn.d.answers.map(a => a.qid));
@@ -1158,7 +1158,7 @@ class Game {
       .concat([[`${from}の手紙`, `答えは書きません。目を閉じて、どんな決まりだったか思い出してみてください。今日あたり、戦いの中で問われるかもしれませんよ。`]]));
   }
   async bag() {
-    const v = await choose('ふくろ', [{ label: 'どうぐ', value: 'i' }, { label: '装備（見た目だけ）', value: 'e' }, { label: '知識', value: 'k' }, { label: '合言葉帳', value: 'a' }, { label: this.story ? '手がかり帳' : '事件の手帳', value: 'm' }, { label: '大事なもの', value: 'd' }]);
+    const v = await choose('ふくろ', [{ label: 'どうぐ', value: 'i' }, { label: '装備（見た目だけ）', value: 'e' }, { label: '知識', value: 'k' }, { label: '合言葉帳', value: 'a' }]);
     if (v === 'i') await say(Object.entries(this.state.items).filter(([, n]) => n > 0).map(([k, n]) => `${this.world.items[k].name} ×${n}：${this.world.items[k].desc}`).concat(['（どうぐは戦闘中に使える）']));
     if (v === 'e') await say(this.story ? '仕事用のスーツと名札（見た目だけ。強さには影響しない）' : 'たびびとの服（見た目だけ。強さには影響しない）');
     if (v === 'k') {
@@ -1317,7 +1317,7 @@ class Game {
   }
   async soundSettings() { // 音楽と効果音を別々にオン・オフ（設定は端末に保存）
     while (true) {
-      const v = await choose('音の設定（iPhoneのマナーモード中は鳴りません）', [{ label: `音楽：${Sound.prefs.bgm ? 'オン' : 'オフ'}`, value: 'b', note: 'たたくと切りかえ' }, { label: `効果音：${Sound.prefs.se ? 'オン' : 'オフ'}`, value: 's', note: 'たたくと切りかえ' }]);
+      const v = await choose('音の設定（マナーモード・消音のときは鳴らないことがあります）', [{ label: `音楽：${Sound.prefs.bgm ? 'オン' : 'オフ'}`, value: 'b', note: 'たたくと切りかえ' }, { label: `効果音：${Sound.prefs.se ? 'オン' : 'オフ'}`, value: 's', note: 'たたくと切りかえ' }]);
       if (!v) return;
       if (v === 'b') Sound.setBgm(!Sound.prefs.bgm);
       if (v === 's') { Sound.setSe(!Sound.prefs.se); Sound.se('ok'); }

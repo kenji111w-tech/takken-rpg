@@ -4078,7 +4078,7 @@
      "確定期日は《5年以内》。設定者の確定請求は《3年》後・《2週間》で確定。元本確定前は随伴しない。"
     ]
    ],
-   "skill": "hosho"
+   "skill": "hoshonin"
   },
   "K4-4": {
    "name": "名前を書くだけの保証人",
@@ -10760,17 +10760,20 @@
     "text": "「抵当権」で弱点を突いた！"
    }
   },
-  "hosho": {
-   "name": "営業保証金",
-   "user": "hero",
-   "mp": 2,
+  "hoshonin": {
+   "name": "保証",
+   "user": "ritsu",
+   "mp": 3,
    "kids": [
-    "G3-GAKU",
-    "G3-KYOTAKUSHO"
+    "K4-KYOKUDO",
+    "K4-HENKO"
    ],
-   "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
+   "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
-    "type": "guard"
+    "type": "heal",
+    "rate": 0.15,
+    "mult": 2,
+    "text": "「保証」で体勢を立て直し、弱点を突いた！"
    }
   },
   "kaijo": {
@@ -10927,6 +10930,19 @@
     "rate": 0.15,
     "mult": 2,
     "text": "「専任の宅建士」で体勢を立て直し、弱点を突いた！"
+   }
+  },
+  "hosho": {
+   "name": "営業保証金",
+   "user": "hero",
+   "mp": 2,
+   "kids": [
+    "G3-GAKU",
+    "G3-KYOTAKUSHO"
+   ],
+   "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
+   "effect": {
+    "type": "guard"
    }
   },
   "bensai": {
