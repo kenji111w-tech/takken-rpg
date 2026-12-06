@@ -35,7 +35,7 @@ function score(q) { // 苦手度：まちがい・迷い・ヒント・遅い答
 export function buildExam(pool, form) {
   const out = [], seen = new Set(Learn.d.answers.filter(a => a.mode === 'mock').map(a => a.qid));
   for (const [sj, n] of Object.entries(form.parts)) {
-    let cand = pool.filter(q => q.subject === sj);
+    let cand = pool.filter(q => q.subject === sj && !(form.exclude && new RegExp(form.exclude).test(q.knowledge_id))); // 免除の分野は出さない
     if (form.weak) cand = shuffle(cand).sort((a, b) => score(b) - score(a));
     else { // 模試で出ていない問題を優先し、同じ知識が続かないように散らす
       const fresh = shuffle(cand.filter(q => !seen.has(q.id))), old = shuffle(cand.filter(q => seen.has(q.id)));
