@@ -10658,8 +10658,8 @@
    "user": "hero",
    "mp": 2,
    "kids": [
-    "K1-SHINRI-YUKO",
-    "K1-SHINRI-MUKO"
+    "K1-KYOGI-MUKO",
+    "K1-KYOGI-3RD"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -10671,8 +10671,8 @@
    "user": "ritsu",
    "mp": 3,
    "kids": [
-    "K1-SAGI-TORI",
-    "K1-SAGI-DAISAN"
+    "K1-SAKUGO-TORI",
+    "K1-SAGI-TORI"
    ],
    "desc": "弱点を突く強い攻撃（権利関係の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -10706,7 +10706,7 @@
    "mp": 2,
    "kids": [
     "K2-SHUTOKU",
-    "K2-SHOKEI"
+    "K2-SHOMETSUJIKO"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {
@@ -10718,8 +10718,8 @@
    "user": "hero",
    "mp": 2,
    "kids": [
-    "K3-ISHI",
-    "K3-NIJU"
+    "K3-NIJU",
+    "K3-HAISHIN"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {
@@ -10731,8 +10731,8 @@
    "user": "ritsu",
    "mp": 3,
    "kids": [
-    "K3-HYODAI",
-    "K3-KYODO"
+    "K3-JIKOGO",
+    "K3-TORIKESHI"
    ],
    "desc": "弱点を突く強い攻撃（権利関係の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -10749,7 +10749,7 @@
    "mp": 3,
    "kids": [
     "K4-FUKA",
-    "K4-KAJITSU"
+    "K4-DAII"
    ],
    "desc": "弱点を突く強い攻撃（権利関係の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -10761,23 +10761,23 @@
    }
   },
   "hoshonin": {
-   "name": "保証",
+   "name": "根抵当の枠",
    "user": "ritsu",
    "mp": 3,
    "kids": [
     "K4-KYOKUDO",
-    "K4-HENKO"
+    "K4-KAKUTEI"
    ],
    "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
     "type": "heal",
     "rate": 0.15,
     "mult": 2,
-    "text": "「保証」で体勢を立て直し、弱点を突いた！"
+    "text": "「根抵当の枠」で体勢を立て直し、弱点を突いた！"
    }
   },
   "kaijo": {
-   "name": "契約の解除",
+   "name": "損害賠償",
    "user": "hero",
    "mp": 3,
    "kids": [
@@ -10790,16 +10790,16 @@
     "on": "K",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「契約の解除」で弱点を突いた！"
+    "text": "「損害賠償」で弱点を突いた！"
    }
   },
   "futekigo": {
-   "name": "契約不適合",
+   "name": "契約の解除",
    "user": "ritsu",
    "mp": 2,
    "kids": [
-    "K5-DOJI",
-    "K5-KIKEN"
+    "K5-SAIKOKU",
+    "K5-MUSAIKOKU"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -10807,7 +10807,7 @@
    }
   },
   "shakuchi": {
-   "name": "借地借家法",
+   "name": "賃貸借",
    "user": "hero",
    "mp": 3,
    "kids": [
@@ -10820,23 +10820,23 @@
     "on": "K",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「借地借家法」で弱点を突いた！"
+    "text": "「賃貸借」で弱点を突いた！"
    }
   },
   "kosin": {
-   "name": "更新の約束",
+   "name": "借地の更新",
    "user": "ritsu",
    "mp": 3,
    "kids": [
-    "K6-SKIKAN",
-    "K6-SKOSHIN"
+    "K6-SKOSHIN",
+    "K6-SKIKAN"
    ],
    "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
     "type": "heal",
     "rate": 0.15,
     "mult": 2,
-    "text": "「更新の約束」で体勢を立て直し、弱点を突いた！"
+    "text": "「借地の更新」で体勢を立て直し、弱点を突いた！"
    }
   },
   "souzoku": {
@@ -10861,8 +10861,8 @@
    "user": "ritsu",
    "mp": 2,
    "kids": [
-    "K7-KANRI",
-    "K7-HOZON"
+    "K7-IRYU",
+    "K7-IRYU2"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {
@@ -10874,8 +10874,8 @@
    "user": "hero",
    "mp": 3,
    "kids": [
-    "G1-TAKUCHI-YOTO",
-    "G1-TAKUCHI-MOKUTEKI"
+    "G1-MUMENKYO",
+    "G1-TORIHIKI"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -10891,8 +10891,8 @@
    "user": "mina",
    "mp": 2,
    "kids": [
-    "G1-KEKKAKU-BAKKIN",
-    "G1-KEKKAKU-KEI"
+    "G1-KEKKAKU-KEI",
+    "G1-KEKKAKU-TORIKESHI"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -10900,7 +10900,7 @@
    }
   },
   "takkenshi": {
-   "name": "宅建士証",
+   "name": "登録の印",
    "user": "hero",
    "mp": 3,
    "kids": [
@@ -10913,23 +10913,23 @@
     "on": "G",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「宅建士証」で弱点を突いた！"
+    "text": "「登録の印」で弱点を突いた！"
    }
   },
   "senin": {
-   "name": "専任の宅建士",
+   "name": "宅建士証",
    "user": "mina",
    "mp": 3,
    "kids": [
     "G2-SHO-KOSHU",
-    "G2-SHO-ITEN"
+    "G2-SHO-TEIJI"
    ],
    "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
     "type": "heal",
     "rate": 0.15,
     "mult": 2,
-    "text": "「専任の宅建士」で体勢を立て直し、弱点を突いた！"
+    "text": "「宅建士証」で体勢を立て直し、弱点を突いた！"
    }
   },
   "hosho": {
@@ -10946,11 +10946,11 @@
    }
   },
   "bensai": {
-   "name": "弁済業務",
+   "name": "保証協会",
    "user": "mina",
    "mp": 3,
    "kids": [
-    "G3-KOKOKU",
+    "G3-KYOKAI",
     "G3-BUNTAN"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
@@ -10959,7 +10959,7 @@
     "on": "G",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「弁済業務」で弱点を突いた！"
+    "text": "「保証協会」で弱点を突いた！"
    }
   },
   "baikai": {
@@ -10967,8 +10967,8 @@
    "user": "hero",
    "mp": 3,
    "kids": [
-    "G4-BAI-SHOMEN",
-    "G4-BAI-KIKAN"
+    "G4-BAI-KIKAN",
+    "G4-BAI-SHURUI"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -10984,8 +10984,8 @@
    "user": "mina",
    "mp": 2,
    "kids": [
-    "G4-KODAI",
-    "G4-KOKOKU-JIKI"
+    "G4-KOKOKU-JIKI",
+    "G4-KODAI"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -10998,7 +10998,7 @@
    "mp": 3,
    "kids": [
     "G5-AITE",
-    "G5-ITSU"
+    "G5-TEIJI"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -11010,27 +11010,27 @@
    }
   },
   "itjuusetsu": {
-   "name": "IT重説",
+   "name": "説明の時期",
    "user": "mina",
    "mp": 3,
    "kids": [
-    "G5-DAIKIN-NAI",
-    "G5-AZUKARI"
+    "G5-ITSU",
+    "G5-DARE"
    ],
    "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
     "type": "heal",
     "rate": 0.15,
     "mult": 2,
-    "text": "「IT重説」で体勢を立て直し、弱点を突いた！"
+    "text": "「説明の時期」で体勢を立て直し、弱点を突いた！"
    }
   },
   "cooling": {
-   "name": "クーリング・オフ",
+   "name": "37条書面",
    "user": "hero",
    "mp": 3,
    "kids": [
-    "G6-37-AITE",
+    "G6-37-HITSU",
     "G6-37-KIMEI"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
@@ -11039,16 +11039,16 @@
     "on": "G",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「クーリング・オフ」で弱点を突いた！"
+    "text": "「37条書面」で弱点を突いた！"
    }
   },
   "tetsuke": {
-   "name": "手付の上限",
+   "name": "クーリング・オフ",
    "user": "mina",
    "mp": 2,
    "kids": [
-    "G6-TETSUKE",
-    "G6-SONGAI"
+    "G6-CO-BASHO",
+    "G6-CO-OWARI"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {
@@ -11061,7 +11061,7 @@
    "mp": 3,
    "kids": [
     "G7-BAIBAI-KEISAN",
-    "G7-DAIRI"
+    "G7-HOSHU-KIHON"
    ],
    "desc": "弱点を突く強い攻撃（宅建業法の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -11077,8 +11077,8 @@
    "user": "mina",
    "mp": 2,
    "kids": [
-    "G7-TORIKESHI",
-    "G7-TEISHI"
+    "G7-TEISHI",
+    "G7-TORIKESHI"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -11090,7 +11090,7 @@
    "user": "hero",
    "mp": 3,
    "kids": [
-    "H1-TOSHI-KUIKI",
+    "H1-KUIKI-KUBUN",
     "H1-SHIGAI"
    ],
    "desc": "弱点を突く強い攻撃（法令上の制限の魔物には2.5倍、それ以外は1.5倍）。",
@@ -11108,7 +11108,7 @@
    "mp": 2,
    "kids": [
     "H1-MENSEKI",
-    "H1-NORIN"
+    "H1-KAIHATSU-TEIGI"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {
@@ -11116,7 +11116,7 @@
    }
   },
   "kenpei": {
-   "name": "建ぺい率",
+   "name": "建築確認",
    "user": "hero",
    "mp": 3,
    "kids": [
@@ -11129,7 +11129,7 @@
     "on": "H",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「建ぺい率」で弱点を突いた！"
+    "text": "「建築確認」で弱点を突いた！"
    }
   },
   "yoseki": {
@@ -11149,7 +11149,7 @@
    }
   },
   "nochi": {
-   "name": "農地法",
+   "name": "事後届出",
    "user": "hero",
    "mp": 3,
    "kids": [
@@ -11162,16 +11162,16 @@
     "on": "H",
     "mult": 2.5,
     "base": 1.5,
-    "text": "「農地法」で弱点を突いた！"
+    "text": "「事後届出」で弱点を突いた！"
    }
   },
   "kokudo": {
-   "name": "事後届出",
+   "name": "農地法",
    "user": "tsuchiya",
    "mp": 2,
    "kids": [
-    "H3-KIBO",
-    "H3-KISEI-KYOKA"
+    "H3-NOCHI3",
+    "H3-TENYO"
    ],
    "desc": "敵の正体と弱点を見抜く。見抜いた敵は再生しなくなり、受けるダメージが1.5倍になる。",
    "effect": {
@@ -11183,8 +11183,8 @@
    "user": "hero",
    "mp": 3,
    "kids": [
-    "Z1-SHUTOKU-SHUTAI",
-    "Z1-SHUTOKU-HIKAZEI"
+    "Z1-SHUTOKU-ZEIRITSU",
+    "Z1-SHUTOKU-MENZEI"
    ],
    "desc": "弱点を突く強い攻撃（税・その他の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -11200,8 +11200,8 @@
    "user": "kaneda",
    "mp": 3,
    "kids": [
-    "Z1-TOROKU-ZEIRITSU",
-    "Z1-TOROKU-JUTAKU"
+    "Z1-SHUTOKU-JUTAKU",
+    "Z1-KOTEI-JUTAKUYOCHI"
    ],
    "desc": "味方全員のHPを15%回復し、敵に強い攻撃をする。",
    "effect": {
@@ -11216,8 +11216,8 @@
    "user": "hero",
    "mp": 3,
    "kids": [
-    "Z2-KOJI-SHUTAI",
-    "Z2-KOJI-KANTEISHI"
+    "Z2-KANTEI-SHURUI",
+    "Z2-KANTEI-HOSHIKI"
    ],
    "desc": "弱点を突く強い攻撃（税・その他の魔物には2.5倍、それ以外は1.5倍）。",
    "effect": {
@@ -11234,7 +11234,7 @@
    "mp": 2,
    "kids": [
     "Z2-KEIHYO-TOHO",
-    "Z2-KEIHYO-SHINCHIKU"
+    "Z2-KEIHYO-OTORI"
    ],
    "desc": "予告中に使うと、たいさくを誤っても大技のダメージが半分になる。",
    "effect": {

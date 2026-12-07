@@ -23,27 +23,49 @@ JOIN = {
            ['ツチヤ', 'じゃあ、ぼくは役所で処分の手続きを進めておくよ。最後の勝負、たのんだよ。'],
            'ツチヤがパーティーをはなれた。', 'カネダが仲間に加わった！'],
 }
-# 技：町ごとに主人公の技1つ＋仲間の技1つ（kids はその町のステージ1・3の知識から自動で選ぶ）
+# 技：町ごとに主人公の技1つ＋仲間の技1つ（kids は SKIDS。技の名前どおりの知識）
 SK = {
     'K1': ('kagami', 'まことの鏡', 'identify', 'ishihyoji', '意思表示', 'hit'),
     'K2': ('dairi', '代理の印', 'hit', 'jiko', '時効の砂時計', 'guard'),
     'K3': ('toki', '登記の盾', 'guard', 'taiko', '対抗要件', 'hit'),
-    'K4': ('teito', '抵当権', 'hit', 'hoshonin', '保証', 'heal'),
-    'K5': ('kaijo', '契約の解除', 'hit', 'futekigo', '契約不適合', 'identify'),
-    'K6': ('shakuchi', '借地借家法', 'hit', 'kosin', '更新の約束', 'heal'),
+    'K4': ('teito', '抵当権', 'hit', 'hoshonin', '根抵当の枠', 'heal'),
+    'K5': ('kaijo', '損害賠償', 'hit', 'futekigo', '契約の解除', 'identify'),
+    'K6': ('shakuchi', '賃貸借', 'hit', 'kosin', '借地の更新', 'heal'),
     'K7': ('souzoku', '相続の木', 'hit', 'iryubun', '遺留分', 'guard'),
     'G1': ('menkyo', '免許証', 'hit', 'kekkaku', '欠格の見ぬき', 'identify'),
-    'G2': ('takkenshi', '宅建士証', 'hit', 'senin', '専任の宅建士', 'heal'),
-    'G3': ('hosho', '営業保証金', 'guard', 'bensai', '弁済業務', 'hit'),
+    'G2': ('takkenshi', '登録の印', 'hit', 'senin', '宅建士証', 'heal'),
+    'G3': ('hosho', '営業保証金', 'guard', 'bensai', '保証協会', 'hit'),
     'G4': ('baikai', '媒介契約', 'hit', 'koukoku', '広告の規制', 'identify'),
-    'G5': ('juusetsu', '重要事項説明', 'hit', 'itjuusetsu', 'IT重説', 'heal'),
-    'G6': ('cooling', 'クーリング・オフ', 'hit', 'tetsuke', '手付の上限', 'guard'),
+    'G5': ('juusetsu', '重要事項説明', 'hit', 'itjuusetsu', '説明の時期', 'heal'),
+    'G6': ('cooling', '37条書面', 'hit', 'tetsuke', 'クーリング・オフ', 'guard'),
     'G7': ('housyu', '報酬の上限', 'hit', 'kantoku', '監督処分', 'identify'),
     'H1': ('toshikei', '都市計画', 'hit', 'kaihatsu', '開発許可', 'guard'),
-    'H2': ('kenpei', '建ぺい率', 'hit', 'yoseki', '容積率', 'heal'),
-    'H3': ('nochi', '農地法', 'hit', 'kokudo', '事後届出', 'identify'),
+    'H2': ('kenpei', '建築確認', 'hit', 'yoseki', '容積率', 'heal'),
+    'H3': ('nochi', '事後届出', 'hit', 'kokudo', '農地法', 'identify'),
     'Z1': ('zeiritsu', '税率の計算', 'hit', 'tokurei', '軽減の特例', 'heal'),
     'Z2': ('kanteika', '鑑定評価', 'hit', 'kouseikyoso', '公正な表示', 'guard'),
+}
+# 技と結びつく知識（技の名前どおりの中身。主人公の技はステージ1、仲間の技はステージ3までに習う知識）
+SKIDS = {
+    'kagami': ['K1-KYOGI-MUKO', 'K1-KYOGI-3RD'], 'ishihyoji': ['K1-SAKUGO-TORI', 'K1-SAGI-TORI'],
+    'dairi': ['K2-KENMEI', 'K2-SEIGEN'], 'jiko': ['K2-SHUTOKU', 'K2-SHOMETSUJIKO'],
+    'toki': ['K3-NIJU', 'K3-HAISHIN'], 'taiko': ['K3-JIKOGO', 'K3-TORIKESHI'],
+    'teito': ['K4-FUKA', 'K4-DAII'], 'hoshonin': ['K4-KYOKUDO', 'K4-KAKUTEI'],
+    'kaijo': ['K5-CHIEN', 'K5-SONGAI'], 'futekigo': ['K5-SAIKOKU', 'K5-MUSAIKOKU'],
+    'shakuchi': ['K6-KIKAN', 'K6-SHUZEN'], 'kosin': ['K6-SKOSHIN', 'K6-SKIKAN'],
+    'souzoku': ['K7-BUN', 'K7-DAISHU'], 'iryubun': ['K7-IRYU', 'K7-IRYU2'],
+    'menkyo': ['G1-MUMENKYO', 'G1-TORIHIKI'], 'kekkaku': ['G1-KEKKAKU-KEI', 'G1-KEKKAKU-TORIKESHI'],
+    'takkenshi': ['G2-TOROKU-YOKEN', 'G2-TOROKU-SAKI'], 'senin': ['G2-SHO-KOSHU', 'G2-SHO-TEIJI'],
+    'hosho': ['G3-GAKU', 'G3-KYOTAKUSHO'], 'bensai': ['G3-KYOKAI', 'G3-BUNTAN'],
+    'baikai': ['G4-BAI-KIKAN', 'G4-BAI-SHURUI'], 'koukoku': ['G4-KOKOKU-JIKI', 'G4-KODAI'],
+    'juusetsu': ['G5-AITE', 'G5-TEIJI'], 'itjuusetsu': ['G5-ITSU', 'G5-DARE'],
+    'cooling': ['G6-37-HITSU', 'G6-37-KIMEI'], 'tetsuke': ['G6-CO-BASHO', 'G6-CO-OWARI'],
+    'housyu': ['G7-BAIBAI-KEISAN', 'G7-HOSHU-KIHON'], 'kantoku': ['G7-TEISHI', 'G7-TORIKESHI'],
+    'toshikei': ['H1-KUIKI-KUBUN', 'H1-SHIGAI'], 'kaihatsu': ['H1-MENSEKI', 'H1-KAIHATSU-TEIGI'],
+    'kenpei': ['H2-KAKUNIN', 'H2-KAKUNIN-KOI'], 'yoseki': ['H2-YOSEKI-KEISAN', 'H2-YOSEKI-DORO'],
+    'nochi': ['H3-JIGO', 'H3-MENSEKI'], 'kokudo': ['H3-NOCHI3', 'H3-TENYO'],
+    'zeiritsu': ['Z1-SHUTOKU-ZEIRITSU', 'Z1-SHUTOKU-MENZEI'], 'tokurei': ['Z1-SHUTOKU-JUTAKU', 'Z1-KOTEI-JUTAKUYOCHI'],
+    'kanteika': ['Z2-KANTEI-SHURUI', 'Z2-KANTEI-HOSHIKI'], 'kouseikyoso': ['Z2-KEIHYO-TOHO', 'Z2-KEIHYO-OTORI'],
 }
 
 
@@ -55,7 +77,11 @@ def world(TOWNS, ORDER, ENEMIES, Q=None):
     for t in ORDER:
         a, an, at, b, bn, bt = SK[t]; mate = MATE[t]
         for sid, nm, typ, user, st in [(a, an, at, 'hero', 1), (b, bn, bt, mate, 3)]:
-            k = kids(t, st)[:2] or kids(t, 1)[:2]
+            k = SKIDS.get(sid) or kids(t, st)[:2] or kids(t, 1)[:2]
+            allk = {}
+            for q in Q:
+                if q['pool'] == 'practice' and q['topic'] != 'identify': allk[q['knowledge_id']] = min(allk.get(q['knowledge_id'], 9), q['stage'])
+            assert all(x in allk and allk[x] <= st for x in k), (sid, k)  # 技を覚える前に習う知識だけ
             pre = t[0]
             eff = dict(identify=dict(type='identify'), guard=dict(type='guard'),
                        heal=dict(type='heal', rate=.15, mult=2 if user != 'hero' else 1.5, text=f'「{nm}」で体勢を立て直し、弱点を突いた！'),
