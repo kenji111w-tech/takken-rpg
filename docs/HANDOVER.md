@@ -39,3 +39,4 @@
 - 法改正に注意：区分所有法（令和8年4月施行の決議要件）、拘禁刑、建築確認の新2号・新3号（令和7年4月）、不動産取得税の免税点・床面積（令和8年4月以後）、報酬告示の空家特例（令和6年7月）。期限つきの税の特例は FACTS に期限を書いてある。毎年見直すこと。
 - ストア用の画像：tools/store_shots_raw.py → tools/store_shots_frame.py（/tmp/tss/store）。
 - 2026-12-06 公開済み：https://kenji111w-tech.github.io/takken-rpg/ （リポジトリ kenji111w-tech/takken-rpg、Pages は main・/root）。
+- 2026-12-13 16:18 ユーザーの依頼で index.html の head に キュッポ工房のタグ（meta kyuppo-game＝takken-rpg と https://kenji111w-tech.github.io/kit/kyuppo-brand.js）を入れた。作業場所からは github.io に届かないので、バーの表示は確かめられていない（アプリ自体はエラーなく動く）。
