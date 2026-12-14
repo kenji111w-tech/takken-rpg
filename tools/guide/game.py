@@ -22,3 +22,24 @@ REGIONS = [
 
 STUDY_GROUPS = [('権利関係', ['K1', 'K2', 'K3', 'K4', 'K5', 'K6', 'K7']), ('宅建業法', ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7']),
                 ('法令上の制限', ['H1', 'H2', 'H3']), ('税・その他', ['Z1', 'Z2'])]
+
+# 攻略サイトの図（ステージIDごと）。数字は docs/FACTS.md（報酬告示）で確かめたもの
+def _fee_fig():
+    x0, w = 20, 300
+    X = lambda m: x0 + m * w / 600
+    segs = [(0, 200, '5.5%', '#f9d9b5'), (200, 400, '4.4%', '#fbe9a8'), (400, 600, '3.3%', '#d8ecb8')]
+    o = ['<svg viewBox="0 0 340 118" role="img" aria-label="売買の媒介の報酬の上限の段階" style="width:100%;max-width:520px;display:block;margin:8px auto">',
+         '<style>.s{font:11px sans-serif;fill:#333}.b{font:bold 13px sans-serif;fill:#222}</style>',
+         f'<text class="s" x="{x0}" y="12">代金（税抜き）を3つに分けて、それぞれに率をかけて足す</text>']
+    for a, b, lab, col in segs:
+        hgt = {'5.5%': 60, '4.4%': 48, '3.3%': 36}[lab]
+        o.append(f'<rect x="{X(a):.1f}" y="{84-hgt}" width="{X(b)-X(a):.1f}" height="{hgt}" fill="{col}" stroke="#666"/>')
+        o.append(f'<text class="b" x="{(X(a)+X(b))/2:.1f}" y="{84-hgt/2+5:.0f}" text-anchor="middle">{lab}</text>')
+    for m, t in ((0, '0'), (200, '200万円'), (400, '400万円'), (600, 'それ以上 →')):
+        o.append(f'<text class="s" x="{X(m):.1f}" y="102" text-anchor="{"start" if m == 0 else "end" if m == 600 else "middle"}">{t}</text>')
+    o.append('</svg>')
+    return ''.join(o)
+
+FIGURES = {
+    'G7-1': [('図：売買の媒介の報酬の上限（依頼者の一方から）', _fee_fig(), '率は消費税込み（課税事業者）。代金は税抜きで計算。400万円超なら「代金×3%＋6万円」に1.1をかける速算式と同じ結果になります。代理は2倍まで。')],
+}
