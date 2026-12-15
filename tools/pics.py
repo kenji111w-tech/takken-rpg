@@ -36,6 +36,20 @@ add('yoseki', '建築のきまり', '容積率', '床を全部足した広さの
     '容積率＝延べ面積÷敷地面積。前面道路が12m未満なら、道路の幅×4/10（住居系）などで計算した数値と、指定容積率の小さいほう。',
     body, '静岡県「建築基準法（抜粋）」（容積率＝建築物の延べ面積の敷地面積に対する割合）、建築基準法第52条1項・2項（docs/FACTS.md）')
 
+
+# 3 2項道路と接道（上から見た図）
+body = ('<rect x="0" y="24" width="240" height="36" fill="#bfbfc6"/>' + label(40, 35, '幅3mの道', 10, '#333')
+        + '<line x1="0" y1="42" x2="240" y2="42" stroke="#fff" stroke-width="1.5" stroke-dasharray="6 4"/>' + label(205, 38, '中心線', 8.5, '#333')
+        + '<rect x="0" y="60" width="240" height="6" fill="#e6c7a0"/>' + '<line x1="0" y1="66" x2="240" y2="66" stroke="#b0301a" stroke-width="2"/>'
+        + '<rect x="70" y="66" width="110" height="60" fill="#cfe5c0" stroke="#4a7a3a"/>' + label(125, 100, '敷地', 11, '#2f5a22')
+        + '<path d="M215 42 v24" stroke="#b0301a" stroke-width="1.5"/>' + label(220, 58, '2m', 10, '#b0301a', 'start')
+        + label(120, 78, '← 中心線から2mの線が道路の境界', 9, '#b0301a', 'middle', False)
+        + '<path d="M70 132 h110" stroke="#1d3d6b" stroke-width="2"/>' + label(125, 146, '道路に2m以上接する（接道義務）', 9.5, '#1d3d6b'))
+add('setback', '建築のきまり', '2項道路と接道', '中心線から2m下がる',
+    '細い道に面した敷地は、道の中心線から2mのところまで下がって（セットバック）、その線を道路の境界とみなします。将来、道を4mに広げるための考え方です。',
+    '道路は幅4m以上。2項道路（4m未満で特定行政庁が指定）は中心線から2mの線を境界とみなす。敷地は道路に2m以上接する。',
+    body, '建築基準法42条1項・2項・43条1項（docs/FACTS.md）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
