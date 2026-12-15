@@ -710,3 +710,10 @@
 
 
 - （2026-12-14 23:08）令和8年度の結果（不動産適正取引推進機構「令和８年度宅地建物取引士資格試験結果の概要」https://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf ）：合格率18.6%、受験者246,440人、合格判定基準は50問中33問以上（登録講習修了者45問中28問以上）。タイトルの「約19%」はこのままでよい。
+
+## 絵とたとえ（2026-12-15）
+data/pics.json（tools/pics.py で作る。絵はオリジナル）。
+| 内容 | 出典 |
+|---|---|
+| 建蔽率＝建築面積÷敷地面積×100。例：建蔽率60%・敷地100㎡なら建築面積60㎡まで | 世田谷区 https://www.city.setagaya.lg.jp/documents/3852/4-4_.pdf 、大阪市 建築基準法の手引き https://www.city.osaka.lg.jp/toshikeikaku/cmsfiles/contents/0000091/91712/8-12-2.pdf |
+| 容積率＝建築物の延べ面積の敷地面積に対する割合 | 静岡県 建築基準法（抜粋） https://www.pref.shizuoka.jp/kurashikankyo/kenchiku/taishinka/1044596/1002530/1047471/1016007.html |
