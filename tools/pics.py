@@ -50,6 +50,22 @@ add('setback', '建築のきまり', '2項道路と接道', '中心線から2m�
     '道路は幅4m以上。2項道路（4m未満で特定行政庁が指定）は中心線から2mの線を境界とみなす。敷地は道路に2m以上接する。',
     body, '建築基準法42条1項・2項・43条1項（docs/FACTS.md）')
 
+
+# 4 クーリングオフの日数
+body = label(120, 16, '書面で告げられた日を1日目と数える', 10.5, '#1d3d6b')
+for d in range(1, 10):
+    x = 8 + (d - 1) * 25; ok = d <= 8
+    body += f'<rect x="{x}" y="28" width="23" height="34" rx="3" fill="{"#d8ecd0" if ok else "#f6d3cc"}" stroke="#3a3a48"/>' + label(x + 11.5, 42, f'{d}日', 9, '#333') + label(x + 11.5, 56, '○' if ok else '×', 11, '#1a7a2a' if ok else '#b0301a')
+body += (label(108, 78, '8日たつまで、書面で撤回・解除できる', 10, '#1a7a2a')
+         + '<rect x="40" y="90" width="22" height="18" rx="2" fill="#d22b2b"/>' + label(51, 103, '〒', 11, '#fff')
+         + label(70, 104, '書面を「出した時」に効力', 10, '#333', 'start')
+         + label(120, 128, '引渡しを受けて代金を全部払ったら、もうできない', 9.5, '#b0301a')
+         + label(120, 144, '事務所等で申し込んだときは、できない', 9.5, '#333', 'middle', False))
+add('cooling', '取引のきまり', 'クーリングオフの日数', '告げられて8日・出した時に効く',
+    'カレンダーに印をつけるように、書面で告げられた日を1日目と数えて8日目までです。手紙をポストに出した時点で効き目があります。',
+    '撤回等ができる旨と方法を書面で告げられた日から起算して8日を経過したら、できなくなる。引渡しを受け、かつ代金の全部を払ったときも、できない。撤回・解除は書面を発した時に効力を生じる。',
+    body, '宅地建物取引業法37条の2・規則16条の6（docs/FACTS.md）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
