@@ -156,6 +156,21 @@ add('hoshokin', '業者のきまり', '営業保証金と分担金', '1,000・50
     '営業保証金は主たる事務所1,000万円、その他の事務所ごとに500万円を供託所に供託。保証協会の社員は営業保証金のかわりに、弁済業務保証金分担金（主たる事務所60万円、その他の事務所ごとに30万円）を保証協会に納付する。',
     body, '宅地建物取引業法25条・64条の9、令2条の4・7条（docs/FACTS.md 329・340行）')
 
+# 10 所有権の取得時効：20年、占有開始時に善意無過失なら10年（民法162条、FACTS 60行）
+X = lambda y: 18 + y * 7.6
+body = label(120, 14, '他人の物を自分の物として使い続けると', 10, '#1d3d6b')
+for y, yrs, t, col in ((46, 10, '始めに善意・無過失', '#3b6aa8'), (94, 20, 'それ以外（悪意・過失あり）', '#b0301a')):
+    body += label(X(0), y - 12, t, 9, col, 'start')
+    body += f'<rect x="{X(0)}" y="{y}" width="{X(yrs) - X(0)}" height="14" fill="{col}" opacity=".85"/>' + label(X(yrs) + 4, y + 11, f'{yrs}年で取得', 10, col, 'start')
+body += f'<line x1="{X(0)}" y1="114" x2="{X(20)}" y2="114" stroke="#3a3a48" stroke-width="1.2"/>'
+for y in (0, 10, 20):
+    body += f'<line x1="{X(y)}" y1="110" x2="{X(y)}" y2="118" stroke="#3a3a48"/>' + (label(X(y) - 2, 130, '占有の始め', 8.5, '#333', 'start', False) if y == 0 else label(X(y), 130, f'{y}年', 8.5, '#333', 'middle', False))
+body += label(120, 146, '所有の意思をもって、平穏・公然に占有', 9, '#1d3d6b')
+add('jikou', '民法のきまり', '所有権の取得時効', '20年・善意無過失なら10年',
+    '長いあいだ、だれからも文句を言われずに自分の物として使い続けると、本当に自分の物になる、というきまりです。始めに「自分の物だ」と信じ、そう信じたことに落ち度がなければ、半分の10年ですみます。',
+    '所有の意思をもって、平穏・公然に他人の物を20年間占有した者は所有権を取得する。占有の開始の時に善意・無過失なら10年。',
+    body, '民法162条（docs/FACTS.md 60行）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
