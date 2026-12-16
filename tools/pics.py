@@ -84,6 +84,26 @@ add('youto', '都市計画のきまり', '用途地域13種類', '住居8・商�
     '第一種・第二種低層住居専用、第一種・第二種中高層住居専用、第一種・第二種住居、準住居、田園住居、近隣商業、商業、準工業、工業、工業専用の13種類。',
     body, '都市計画法8条1項1号・9条（docs/FACTS.md）')
 
+# 6 法定相続分：3つの円グラフ（配偶者と、子・直系尊属・兄弟姉妹）
+import math
+def pie(cx, cy, r, frac, c1, c2):
+    a = 2 * math.pi * frac
+    x = cx + r * math.sin(a); y = cy - r * math.cos(a)
+    big = 1 if frac > 0.5 else 0
+    return (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{c2}" stroke="#3a3a48" stroke-width="1.2"/>'
+            + f'<path d="M{cx},{cy} L{cx},{cy - r} A{r},{r} 0 {big} 1 {x:.1f},{y:.1f} Z" fill="{c1}" stroke="#3a3a48" stroke-width="1.2"/>')
+SP, OT = '#f6c9a8', '#cfe0f2'
+body = label(120, 14, '配偶者はいつも相続人', 10.5, '#1d3d6b')
+for i, (frac, f1, other, f2) in enumerate([(1/2, '1/2', '子', '1/2'), (2/3, '2/3', '親など', '1/3'), (3/4, '3/4', '兄弟姉妹', '1/4')]):
+    cx = 42 + i * 78
+    body += pie(cx, 64, 30, frac, SP, OT)
+    body += label(cx, 108, f'配偶者 {f1}', 10, '#8a3a10') + label(cx, 124, f'{other} {f2}', 10, '#1d3d6b')
+body += label(120, 144, '相手が遠い親族ほど、配偶者の分が大きい', 9, '#333', 'middle', False)
+add('souzoku', '相続のきまり', '法定相続分', '配偶者1/2・2/3・3/4',
+    'ホールケーキを家族で分けるとき、いっしょに分ける相手によって配偶者の取り分が変わります。子となら半分ずつ、親などとなら3分の2、兄弟姉妹となら4分の3です。',
+    '配偶者と子は各2分の1。配偶者と直系尊属は配偶者3分の2・直系尊属3分の1。配偶者と兄弟姉妹は配偶者4分の3・兄弟姉妹4分の1。同じ順位の人が何人かいれば等しく分ける。',
+    body, '民法900条（docs/FACTS.md 法定相続分）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
