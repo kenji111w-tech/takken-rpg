@@ -138,6 +138,24 @@ add('baikai', '業者のきまり', '媒介契約の3種類', '登録7日・5日
     '専任媒介契約はほかの業者に重ねて頼めない。有効期間は3か月まで。指定流通機構への登録は専任7日以内・専属専任5日以内（休業日は数えない）。業務の報告は専任2週間に1回以上・専属専任1週間に1回以上。',
     body, '宅地建物取引業法34条の2・規則15条の10（docs/FACTS.md 352〜356行）')
 
+# 9 営業保証金と弁済業務保証金分担金（本店＋支店2つの例、FACTS 329・340行）
+body = label(120, 14, '本店＋支店2つのとき', 11, '#1d3d6b')
+k = 0.034; base = 104
+body += f'<rect x="34" y="{base - 1000 * k}" width="62" height="{1000 * k}" fill="#3b6aa8" stroke="#fff" stroke-width="1"/>' + label(65, base - 1000 * k / 2 + 4, '本店1,000', 9, '#fff')
+for i in range(2):
+    y = base - 1000 * k - 500 * k * (i + 1)
+    body += f'<rect x="34" y="{y}" width="62" height="{500 * k}" fill="#7aa6d6" stroke="#fff" stroke-width="1"/>' + label(65, y + 500 * k / 2 + 4, '支店500', 9, '#fff')
+body += label(65, base - 2000 * k - 6, '2,000万円', 11, '#b0301a') + label(65, base + 14, '営業保証金', 9.5, '#1d3d6b') + label(65, base + 27, '自分で供託所へ', 8.5, '#555', 'middle', False)
+h = 120 * k
+body += f'<rect x="144" y="{base - h}" width="62" height="{h}" fill="#f2a33a" stroke="#fff" stroke-width="1"/>' + label(175, base - h - 6, '120万円', 11, '#b0301a')
+body += label(175, base - h - 22, '60＋30×2', 9, '#8a3a10') + label(175, base + 14, '分担金', 9.5, '#1d3d6b') + label(175, base + 27, '保証協会に納める', 8.5, '#555', 'middle', False)
+body += f'<line x1="20" y1="{base}" x2="224" y2="{base}" stroke="#3a3a48" stroke-width="1.2"/>'
+body += label(120, 146, '本店1,000・支店500 ／ 本店60・支店30（万円）', 9, '#1d3d6b')
+add('hoshokin', '業者のきまり', '営業保証金と分担金', '1,000・500万円と60・30万円',
+    'ひとりで大きな保証のお金を積むか、仲間の組合（保証協会）に入って少しずつ出し合うかのちがいです。組合に入れば、出すお金はずっと少なくてすみます。',
+    '営業保証金は主たる事務所1,000万円、その他の事務所ごとに500万円を供託所に供託。保証協会の社員は営業保証金のかわりに、弁済業務保証金分担金（主たる事務所60万円、その他の事務所ごとに30万円）を保証協会に納付する。',
+    body, '宅地建物取引業法25条・64条の9、令2条の4・7条（docs/FACTS.md 329・340行）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
