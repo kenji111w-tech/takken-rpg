@@ -104,6 +104,23 @@ add('souzoku', '相続のきまり', '法定相続分', '配偶者1/2・2/3・3/
     '配偶者と子は各2分の1。配偶者と直系尊属は配偶者3分の2・直系尊属3分の1。配偶者と兄弟姉妹は配偶者4分の3・兄弟姉妹4分の1。同じ順位の人が何人かいれば等しく分ける。',
     body, '民法900条（docs/FACTS.md 法定相続分）')
 
+# 7 借地権の存続期間：30年 → 最初の更新20年 → その後10年（借地借家法3条・4条）
+sc = 2.6
+body = label(120, 14, '借地権の存続期間', 11, '#1d3d6b')
+x = 12
+for yrs, t, col in ((30, '最初 30年', '#3b6aa8'), (20, '更新 20年', '#5b8ac0'), (10, '10年', '#7aa6d6'), (10, '10年', '#7aa6d6')):
+    w = yrs * sc
+    body += f'<rect x="{x:.1f}" y="44" width="{w:.1f}" height="28" fill="{col}" stroke="#fff" stroke-width="1.5"/>' + label(x + w / 2, 62, t, 9.5 if yrs > 10 else 8.5, '#fff')
+    x += w
+body += label(x + 6, 62, '…', 12, '#555', 'start')
+body += (label(51, 92, '契約で長く', 9, '#333', 'middle', False) + label(51, 104, '決めればその期間', 9, '#333', 'middle', False)
+         + label(160, 98, '2回目からの更新は10年', 9.5, '#1d3d6b')
+         + label(120, 134, '30年 → 20年 → 10年', 13, '#b0301a'))
+add('shakuchi', '借地借家のきまり', '借地権の存続期間', '30年→20年→10年',
+    '最初の約束はいちばん長く、そのあとは区切りを短くしながら続けていく約束です。家を建てて長く住めるよう、最初が30年になっています。',
+    '借地権の存続期間は30年（契約でこれより長く定めればその期間）。最初の更新後は20年、2回目以降は10年（これより長く定めればその期間）。',
+    body, '借地借家法3条・4条（docs/FACTS.md 借地借家法）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
