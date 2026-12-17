@@ -235,6 +235,23 @@ add('kaihatsu', '都市計画のきまり', '開発許可が要らない広さ',
     '開発許可が不要な規模：市街化区域1,000㎡未満（三大都市圏の既成市街地などは500㎡未満）、区域区分が定められていない都市計画区域と準都市計画区域3,000㎡未満（どちらも条例で300㎡まで引き下げ可）。市街化調整区域には規模による例外はない。都市計画区域・準都市計画区域の外では1ha以上で許可が要る。',
     body, '都市計画法 第29条、施行令 第19条・第22条の2（docs/FACTS.md 507・508行）')
 
+# 15 宅建士証の交付と更新（宅建業法22条の2・22条の3、FACTS 316・317行）
+body = label(120, 14, '宅建士証：申請前6か月以内に法定講習', 10, '#1d3d6b')
+body += '<line x1="14" y1="58" x2="226" y2="58" stroke="#3a3a48" stroke-width="2"/><path d="M226 58 l-6 -4 v8z" fill="#3a3a48"/>'
+body += '<rect x="34" y="50" width="26" height="16" rx="3" fill="#5a8ac0"/>' + label(47, 44, '講習', 8.5, '#3b6aa8')
+body += '<circle cx="62" cy="58" r="5" fill="#b0301a"/>' + label(62, 80, '交付', 10, '#b0301a')
+body += f'<path d="M66 70 h116" stroke="#5a9a4a" stroke-width="6"/>' + label(124, 52, '有効期間5年', 10, '#2f6a28')
+body += '<rect x="156" y="50" width="26" height="16" rx="3" fill="#5a8ac0"/>' + label(169, 44, '講習', 8.5, '#3b6aa8')
+body += '<circle cx="186" cy="58" r="5" fill="#b0301a"/>' + label(186, 80, '更新', 10, '#b0301a')
+body += '<rect x="14" y="94" width="212" height="50" rx="5" fill="#fff" stroke="#3b6aa8"/>'
+body += label(120, 110, '講習がいらないとき', 9.5, '#1d3d6b')
+body += label(120, 124, '試験に合格した日から1年以内の交付', 8.5, '#333', 'middle', False)
+body += label(120, 137, '登録の移転に伴う交付', 8.5, '#333', 'middle', False)
+add('shikakusho', '業者のきまり', '宅建士証の交付と更新', '5年ごと・前6か月以内に講習',
+    '運転免許証の更新のように、宅建士証にも5年の期限があり、交付と更新の前に講習を受けます。',
+    '宅建士証は登録している知事に交付を申請し、申請の日前6か月以内に行われる知事指定の講習（法定講習）を受ける。ただし試験合格日から1年以内の者と、登録の移転に伴う交付は講習不要。有効期間は5年で、更新のときも6か月以内の講習を受ける（1年以内の例外は使えない）。',
+    body, '宅地建物取引業法 第22条の2・第22条の3（docs/FACTS.md 316・317行）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
