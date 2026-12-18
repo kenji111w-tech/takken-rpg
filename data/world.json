@@ -5801,7 +5801,10 @@
      "相手が《業者》なら説明は不要、でも《書面》と《記名》は必要。"
     ]
    ],
-   "skill": "juusetsu"
+   "skill": "juusetsu",
+   "pics": [
+    "juusetsu"
+   ]
   },
   "G5-2": {
    "name": "物件の見取り図",
