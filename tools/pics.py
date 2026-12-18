@@ -500,6 +500,26 @@ add('tentai', '借地借家のきまり', '転貸と敷金', '承諾がいる・
     '賃借人は、賃貸人の承諾を得なければ転貸できない。違反して第三者に使用・収益をさせたときは解除できる（背信的行為と認めるに足りない特段の事情があるときは解除権は発生しない：判例）。適法な転貸なら、転借人は賃借人の債務の範囲を限度として賃貸人に直接義務を負う。敷金は、賃貸借が終了して賃貸物の返還を受けたときに、賃借人の金銭債務を差し引いた残額を返す。賃借人から敷金を債務に充てるよう請求することはできない。',
     body, '民法 第612条・第613条・第622条の2、最高裁判決（docs/FACTS.md 180〜182・185行）')
 
+# 30 宅建業の「取引」（宅建業法2条2号、FACTS 276行）
+body = label(120, 13, '宅建業にあたる「取引」', 10.5, '#1d3d6b')
+heads = [('', 6, 56), ('自ら', 66, 54), ('代理', 124, 54), ('媒介', 182, 54)]
+for t, x, w in heads:
+    if t:
+        body += f'<rect x="{x}" y="22" width="{w}" height="18" rx="3" fill="#5b6f8f"/>' + label(x + w / 2, 35, t, 8.5, '#fff')
+rows = [('売買', [True, True, True]), ('交換', [True, True, True]), ('貸借', [False, True, True])]
+for i, (r, vals) in enumerate(rows):
+    y = 44 + i * 26
+    body += f'<rect x="6" y="{y}" width="56" height="22" rx="3" fill="#2f5fa0"/>' + label(34, y + 15, r, 9, '#fff')
+    for (t, x, w), v in zip(heads[1:], vals):
+        col = '#2f6a28' if v else '#b0301a'
+        body += f'<rect x="{x}" y="{y}" width="{w}" height="22" rx="3" fill="#fff" stroke="{col}"/>' + label(x + w / 2, y + 15, 'あたる' if v else 'あたらない', 8 if v else 7.4, col)
+body += label(120, 134, '自ら貸主として貸すのは「取引」にあたらない', 8, '#b0301a')
+body += label(120, 146, '「業として」は、相手・目的・反復継続などを総合して判断', 7, '#555', 'middle', False)
+add('torihiki', '業者のきまり', '宅建業の「取引」', '自ら貸すのは取引でない',
+    '3×3のます目に○と×を書きこむように、「自ら・代理・媒介」と「売買・交換・貸借」の組み合わせで覚えます。',
+    '宅建業は、宅地・建物の売買・交換、または売買・交換・貸借の代理・媒介をする行為で、業として行うもの。自ら貸主として貸借するのは含まれない。「業として行う」かは、取引の対象者・目的・取得経緯・態様・反復継続性などを総合的に判断する。',
+    body, '宅地建物取引業法 第2条第2号、国交省「宅地建物取引業法の解釈・運用の考え方」（docs/FACTS.md 276・277行）')
+
 out = pathlib.Path(__file__).resolve().parent.parent / 'data' / 'pics.json'
 out.write_text(json.dumps(PICS, ensure_ascii=False, indent=1) + '\n')
 print('wrote', len(PICS), 'pics ->', out)
