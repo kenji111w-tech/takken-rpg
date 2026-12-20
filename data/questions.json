@@ -40937,45 +40937,6 @@
    "data_version": "2026.12.06"
   },
   {
-   "id": "V0-S01",
-   "pool": "practice",
-   "kind": "situation",
-   "enemy": "nemuke",
-   "mock_set": null,
-   "subject": "導入",
-   "topic": "試験のしくみ",
-   "knowledge_id": "V0-EXAM-FIELD",
-   "town": "V0",
-   "stage": 0,
-   "difficulty": 1,
-   "question": "ネムケ・ゴースト「宅建の試験なんて、宅建業法だけ覚えればいいのさ……ふわぁ」",
-   "choices": [
-    "権利関係など4分野から出る",
-    "宅建業法の1分野だけから出る",
-    "民法と宅建業法の2分野だけ"
-   ],
-   "answer": 0,
-   "shuffle": "all",
-   "hint": "",
-   "weakness_tag": null,
-   "explanation": "出題は、権利関係（民法等）14問・宅建業法20問・法令上の制限8問・税その他8問の4分野。",
-   "choice_explanations": [
-    "正しい。",
-    "4分野から出る。",
-    "4分野から出る。"
-   ],
-   "source_title": "宅地建物取引士資格試験の案内（不動産適正取引推進機構）",
-   "source_url": "https://www.retio.or.jp/exam/",
-   "legal_reference": "宅地建物取引業法施行規則 第8条（試験の内容）",
-   "checked_date": "2026-12-05",
-   "effective_from": null,
-   "drafted_by": "Claude",
-   "checked_by": "Claude（docs/FACTS.md の公式資料と照合）",
-   "approved_by": null,
-   "review_status": "verified",
-   "data_version": "2026.12.06"
-  },
-  {
    "id": "V0-S02",
    "pool": "practice",
    "kind": "situation",
@@ -41075,7 +41036,7 @@
    "shuffle": "all",
    "hint": "",
    "weakness_tag": null,
-   "explanation": "試験のしくみ（4分野・50問・2時間・合格点は相対評価）を知れば、眠気は消える。",
+   "explanation": "試験のしくみ（50問・2時間・合格点は相対評価）を知れば、眠気は消える。",
    "choice_explanations": [
     "正しい。",
     "ちがう魔物。",
