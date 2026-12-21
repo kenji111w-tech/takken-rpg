@@ -6,7 +6,7 @@ SRC = '/tmp/tss'; OUT = '/tmp/tss/store'; os.makedirs(OUT, exist_ok=True)
 BLACK = '/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc'
 BOLD = '/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
 CAP = [
-    ('遊びながら宅建士に合格', 'まちの家を守る、不動産屋のRPG'),
+    ('遊びながら宅建士の勉強', 'まちの家を守る、不動産屋のRPG'),
     ('ひだまり市の地区をめぐる', '権利関係・宅建業法・法令上の制限・税の4分野'),
     ('魔物の名前と札がヒント', '「無効」「取消し」…大事な言葉がひと目でわかる'),
     ('ミニゲームで数字を覚える', 'クーリング・オフ、報酬計算、開発許可…'),
@@ -68,6 +68,6 @@ center_x = (W - t.width) // 2
 f1 = jp(BLACK, 64); f2 = jp(BOLD, 34)
 def ctext(y, s, f, c):
     w = d.textlength(s, font=f); d.text((center_x - w / 2, y), s, font=f, fill=c)
-ctext(140, '遊びながら', f2, (240, 240, 250)); ctext(195, '宅建士に合格', jp(BLACK, 50), (255, 214, 92)); ctext(290, '～ひだまり不動産～', f2, (240, 240, 250))
+ctext(140, '遊びながら', f2, (240, 240, 250)); ctext(195, '宅建士の勉強', jp(BLACK, 50), (255, 214, 92)); ctext(290, '～ひだまり不動産～', f2, (240, 240, 250))
 im.save(f'{OUT}/feature_graphic_1024x500.png')
 print(sorted(os.listdir(OUT)))
