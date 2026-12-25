@@ -51,6 +51,7 @@
 - check_length の「目立って長い」1件（ID-kurokagi）は 12-22 の決定どおり残す。
 - 残り：判断待ち1〜4は聞かない（12-23 14:42「そのままに」）。
 
+- 12-26 00:50 通しの確認（今夜の強い言い方の直しのあと）：smoke・regress・regress3・test_controls・test_pics_stage・examtest（乙4は test_story・test_aiko・test_exam も）を走らせた。エラーは外のサイト（github.io・google）へつなげないものだけ（この環境の制限）。regress・regress3 は90秒の制限で途中で切れていたので、takken で制限を500秒にして走らせ、regress は errors none、regress3 は rc=0 を確かめた。まとめ表の幅（/tmp/tblw.py）は6本とも errors []、授業・問題・図鑑を直接開く確かめ（/tmp/dview.py、乙4・eisei・unkan・fp3）ははみ出し0。直すものなし
 - 12-26 00:06 まとめ表と授業の強い言い方を見直した：授業と js/oboe.js で強い語を含む62文を FACTS と比べた。だけ・すべて・必ず・いちばんは条文の書きぶり（民法95・96・104・108・145〜150・416・900条、宅建業法3・5・34条の2・37・40・66条、規則16条の2、報酬告示、都市計画法13条、建築基準法52・55・56条など）か、FACTS 714行（台地は洪水に比較的安全）・規約どおりで、直すものはなかった。版上げなし
 - 12-25 23:39 説明の書類と今の tools を照らした（README・docs/*.md。HANDOVER の記録の行と FACTS はのぞく）：GUIDE_SPEC の作り方の「tools/guide_build.py・guide_shots.py」（ない）→ tools/guide/build.py・shots.py・battle_shots.py・check.py。ほかのゲームのポート・消した rechoice.py を指す文はなかった
 - 12-25 23:32 tools の写しの残りを調べた：衛生管理者用の rechoice.py（eq_*.py だけを書きかえる道具。このリポジトリには eq_*.py がない）を消した。テスト道具の既定のポートを、このゲームのポートにそろえた（環境変数 PORT を付けないとき、ほかのゲームのサーバーを見に行っていた）（8768）。作り直しを写しで走らせて data/*.json 変わらず、check 0、examtest errors []（PORT なし）。版上げなし
