@@ -51,6 +51,7 @@
 - check_length の「目立って長い」1件（ID-kurokagi）は 12-22 の決定どおり残す。
 - 残り：判断待ち1〜4は聞かない（12-23 14:42「そのままに」）。
 
+- 12-25 22:55 通しの確認（今日の直しのあと）：check_data・check_taught・check_terms・check_length が 0、check_town 0、guide の build→check が errs []、examtest errors []。直すものなし
 - 12-25 22:47 作り直しを写しで確かめた（tk_world.py・tk_chars.py・pics.py）：data/*.json は変わらない。版上げなし
 - 12-25 22:24 今日直した言い方の取り残し（1.0.173）：Z2 の状況問題（機構が買い取るなんてできっこない）の正解「貸付債権の譲受けは中心の業務」と説明「中心の業務。」が残っていた→「13条1項1号の業務」に（tools/tt_Z2.py → tk_world.py、questions.json の差はこの2つだけ）。check 0000・guide errs []。
 - 12-25 22:16 住宅金融支援機構の「中心」の言い方をそろえた（1.0.172）：合言葉で直した「本業・中心」（条文にない言い方）が、Z2-2 の授業・要点、問題の解説、絵 kikou の short・analogy・point、区別して覚える（js/oboe.js）に残っていた。機構法13条（FACTS.md 701・702行）の言い方にそろえた：「中心の業務は証券化支援」→「業務の1つめ（法13条1項1号）は証券化支援」、要点「機構の中心は…譲受けと債務保証」→「機構の業務には…譲受けと債務保証がある」など13か所（tools/tt_Z2.py・tools/pics.py・js/oboe.js と JSON）。tk_world.py・pics.py で作りなおしても JSON は同じ。check 0・guide errs []。
