@@ -51,6 +51,7 @@
 - check_length の「目立って長い」1件（ID-kurokagi）は 12-22 の決定どおり残す。
 - 残り：判断待ち1〜4は聞かない（12-23 14:42「そのままに」）。
 
+- 12-25 23:39 説明の書類と今の tools を照らした（README・docs/*.md。HANDOVER の記録の行と FACTS はのぞく）：GUIDE_SPEC の作り方の「tools/guide_build.py・guide_shots.py」（ない）→ tools/guide/build.py・shots.py・battle_shots.py・check.py。ほかのゲームのポート・消した rechoice.py を指す文はなかった
 - 12-25 23:32 tools の写しの残りを調べた：衛生管理者用の rechoice.py（eq_*.py だけを書きかえる道具。このリポジトリには eq_*.py がない）を消した。テスト道具の既定のポートを、このゲームのポートにそろえた（環境変数 PORT を付けないとき、ほかのゲームのサーバーを見に行っていた）（8768）。作り直しを写しで走らせて data/*.json 変わらず、check 0、examtest errors []（PORT なし）。版上げなし
 - 12-25 23:23 問題の強い言い方を見直した：正解・解説で強い語を含む82文を FACTS と比べた。だけ・すべて・必ず・最もは、条文の書きぶり（法3条・7条・19条の2・22条の2・34条の2・37条・66条、規則16条の2・16条の4の3、報酬告示、都市計画法29条、建築基準法52・55・56条、民法93〜117条、不登法119条、措置法、規約施行規則9条＝FACTS 708行など）どおりで、直すものはなかった。版上げなし
 - 12-25 22:55 通しの確認（今日の直しのあと）：check_data・check_taught・check_terms・check_length が 0、check_town 0、guide の build→check が errs []、examtest errors []。直すものなし
