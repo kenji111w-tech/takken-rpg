@@ -7,3 +7,12 @@
 - 問題はすべて自作。法令の事実は docs/FACTS.md（e-Gov法令検索などの公式資料で確認したもの）だけを使う。
 - 試験の分野：権利関係・宅建業法・法令上の制限・税・その他（50問・2時間）。
 - 仕様：docs/SPEC.md　引き継ぎ：docs/HANDOVER.md
+
+## テスト（tools/）
+先にサーバーを起動する（例 `python3 -m http.server 8768`）。どの道具も、ポートは環境変数 PORT で変えられる（付けなければこの本の 8768）。だめなときは rc=1 で終わる。
+- まとめて：`bash tools/test_asobiba.sh 8768`（あそびばのテスト一式。test_miniopen・test_playopen・test_playdeep・test_minisize・test_storysize・test_bossnote）
+- 起動・全体：`python3 tools/smoke.py`（起動）／ `tools/regress.py`（記録・読み込み・戦いなど）／ `tools/regress3.py`（雑魚とボスに勝てるか）
+- 操作・音・絵：`tools/test_controls.py`（斜め歩き・話しかけ）／ `tools/test_sound.py`（曲の切りかえ・オフ）／ `tools/test_pics.py`（絵の文字のはみ出し）／ `tools/test_pics_stage.py`（授業の「絵で見る」）
+- 模試：`python3 tools/examtest.py "" 1`（模試を最後まで答えて採点）
+- 通し：`python3 tools/uslice.py K1 K2 …`（町を順にボスまで。町を省くと全部）／ `python3 tools/monkey.py <種> <秒>`（ランダムに押し続ける）
+- tools/playthrough.py は乙4から写したもので、この本では単独では動かない（test_sound.py が中の関数を使うので残している）
