@@ -765,3 +765,4 @@ data/pics.json（tools/pics.py で作る。絵はオリジナル）。
 | 治水地形分類図は扇状地・自然堤防・旧河道・後背湿地などの地形分類を表示した主題図（715〜719行の国土地理院の資料のページ） | 国土地理院 https://www.gsi.go.jp/bousaichiri/bousaichiri41051.html | 2026-12-27 |
 | 耐震・免震・制振の説明（723行）の出典ページ | 政府広報 Highlighting Japan 2017年1月号 https://www.gov-online.go.jp/eng/publicity/book/hlj/html/201701/201701_03_jp.html | 2026-12-27 |
 | 建築着工統計調査は国土交通省総合政策局が公表（713行） | 国交省 https://www.mlit.go.jp/statistics/details/jutaku_list.html | 2026-12-27 |
+| 民法の成年年齢は、明治29年の制定以来20歳だったが、平成30年の改正（平成30年法律第59号）で18歳に引き下げられ、令和4年4月1日から施行（K1-016 の「以前は20歳」、2026-12-27 数字の見回りで確かめた） | 法務省「民法の一部を改正する法律(成年年齢関係)について」 | https://www.moj.go.jp/MINJI/minji07_00218.html | 2026-12-27 |
