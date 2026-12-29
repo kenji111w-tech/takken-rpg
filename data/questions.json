@@ -25290,8 +25290,8 @@
    "question": "ウソノヤクソクが「名前だけ売ったことに」と書いた紙をひらひらさせている。この魔物の正体は？",
    "choices": [
     "相手と通じたウソの契約（虚偽表示）",
-    "勘ちがいで結んでしまった契約（錯誤）",
-    "おどして無理に結ばせた契約（強迫）"
+    "勘ちがいで結んでしまった契約",
+    "おどして無理に結ばせた契約"
    ],
    "answer": 0,
    "shuffle": "all",
@@ -25691,7 +25691,7 @@
    "choices": [
     "かんちがいの意思表示（錯誤）",
     "相手と通じたウソ（虚偽表示）",
-    "18歳未満のひとりの契約（未成年者）"
+    "18歳未満の人が、ひとりで結んだ契約"
    ],
    "answer": 0,
    "shuffle": "all",
@@ -26091,7 +26091,7 @@
    "choices": [
     "だまして契約させる（詐欺）",
     "じょうだんで言った契約（心裡留保）",
-    "親の同意をとらない契約（未成年者）"
+    "親にだまって結んだ、18歳未満の人の契約"
    ],
    "answer": 0,
    "shuffle": "all",
@@ -41002,6 +41002,123 @@
     "正しい。",
     "50問・2時間。",
     "50問・2時間。"
+   ],
+   "source_title": "宅地建物取引士資格試験の案内（不動産適正取引推進機構）",
+   "source_url": "https://www.retio.or.jp/exam/",
+   "legal_reference": "宅地建物取引士資格試験の案内",
+   "checked_date": "2026-12-05",
+   "effective_from": null,
+   "drafted_by": "Claude",
+   "checked_by": "Claude（docs/FACTS.md の公式資料と照合）",
+   "approved_by": null,
+   "review_status": "verified",
+   "data_version": "2026.12.06"
+  },
+  {
+   "id": "V0-S01",
+   "pool": "practice",
+   "kind": "situation",
+   "enemy": "nemuke",
+   "mock_set": null,
+   "subject": "導入",
+   "topic": "試験のしくみ",
+   "knowledge_id": "V0-EXAM-FIELD",
+   "town": "V0",
+   "stage": 0,
+   "difficulty": 1,
+   "question": "ネムケ・ゴースト「試験の分野は、税金の1つだけさ……むにゃ」",
+   "choices": [
+    "分野は4つ。権利関係・宅建業法・法令上の制限・税・その他",
+    "分野は税金の1つだけ",
+    "分野は宅建業法と税金の2つだけ"
+   ],
+   "answer": 0,
+   "shuffle": "all",
+   "hint": "",
+   "weakness_tag": null,
+   "explanation": "試験の分野は、権利関係・宅建業法・法令上の制限・税・その他の4つ。",
+   "choice_explanations": [
+    "正しい。",
+    "分野は4つある。",
+    "分野は4つある。"
+   ],
+   "source_title": "宅地建物取引士資格試験の案内（不動産適正取引推進機構）",
+   "source_url": "https://www.retio.or.jp/exam/",
+   "legal_reference": "宅地建物取引士資格試験の案内",
+   "checked_date": "2026-12-05",
+   "effective_from": null,
+   "drafted_by": "Claude",
+   "checked_by": "Claude（docs/FACTS.md の公式資料と照合）",
+   "approved_by": null,
+   "review_status": "verified",
+   "data_version": "2026.12.06"
+  },
+  {
+   "id": "V0-S04",
+   "pool": "practice",
+   "kind": "situation",
+   "enemy": "nemuke",
+   "mock_set": null,
+   "subject": "導入",
+   "topic": "試験のしくみ",
+   "knowledge_id": "V0-EXAM-4SHI",
+   "town": "V0",
+   "stage": 0,
+   "difficulty": 1,
+   "question": "ネムケ・ゴースト「答えは自分で文章を書くんだ……めんどうだなあ……」",
+   "choices": [
+    "4つの答えから1つを選ぶ四肢択一だ",
+    "全部の問題で文章を書く",
+    "○か×かを選ぶだけだ"
+   ],
+   "answer": 0,
+   "shuffle": "all",
+   "hint": "",
+   "weakness_tag": null,
+   "explanation": "宅建試験は四肢択一（4つの選択肢から1つを選ぶ）。50問を2時間で解く。",
+   "choice_explanations": [
+    "正しい。",
+    "文章は書かない。4つから1つを選ぶ。",
+    "○×ではなく、4つから1つを選ぶ。"
+   ],
+   "source_title": "宅地建物取引士資格試験の案内（不動産適正取引推進機構）",
+   "source_url": "https://www.retio.or.jp/exam/",
+   "legal_reference": "宅地建物取引士資格試験の案内",
+   "checked_date": "2026-12-05",
+   "effective_from": null,
+   "drafted_by": "Claude",
+   "checked_by": "Claude（docs/FACTS.md の公式資料と照合）",
+   "approved_by": null,
+   "review_status": "verified",
+   "data_version": "2026.12.06"
+  },
+  {
+   "id": "V0-S05",
+   "pool": "practice",
+   "kind": "situation",
+   "enemy": "nemuke",
+   "mock_set": null,
+   "subject": "導入",
+   "topic": "試験のしくみ",
+   "knowledge_id": "V0-EXAM-TIME",
+   "town": "V0",
+   "stage": 0,
+   "difficulty": 1,
+   "question": "ネムケ・ゴースト「試験時間は、たったの30分さ……あわてて寝られないよ……」",
+   "choices": [
+    "試験時間は2時間だ",
+    "試験時間は30分だ",
+    "試験時間は1日がかりだ"
+   ],
+   "answer": 0,
+   "shuffle": "all",
+   "hint": "",
+   "weakness_tag": null,
+   "explanation": "宅建試験の時間は2時間（13時〜15時）。登録講習修了者は13時10分〜15時。",
+   "choice_explanations": [
+    "正しい。",
+    "2時間ある。",
+    "2時間で終わる。"
    ],
    "source_title": "宅地建物取引士資格試験の案内（不動産適正取引推進機構）",
    "source_url": "https://www.retio.or.jp/exam/",
