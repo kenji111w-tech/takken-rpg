@@ -20,13 +20,14 @@ YARD = """
 #.RR.RR..=..RR.R.#
 #..1.....=....a..#
 #........=.......#
-#.b...2..=...3...#
+#.b....2.=....3..#
 #.RR.RR..=..RR.R.#
 #.RR.RR..=..RR.R.#
 #..c.....=....4..#
 #T.......=....B.T#
 #........=.......#
 ########xx########"""
+# 2026-12-29：2と3の印は、手前（画面の下）の建物にかくれて見えなかったので、手前が空いているマスへ1つずらした
 HQ = """
 ##################
 #RRRR..RRRRR..RRR#
@@ -37,7 +38,7 @@ HQ = """
 #.RR.RR..=..RR.R.#
 #..1.....=....a..#
 #........=.......#
-#.b...2..=...3...#
+#.b....2.=....3..#
 #.RR.RR..=..RR.R.#
 #.RR.RR..=..RR.R.#
 #..c.....=....4..#
@@ -182,6 +183,10 @@ def build():
     for q in Q:
         if q['kind'] == 'situation':
             q['choices'] = [(_re2.sub(r'^(その通り|そのとおり|そうだ|いや)[、。！,]\s*', '', c) or c) for c in q['choices']]
+    # 出典欄を問題ごとに直したもの（12-25〜26 に JSON を直接直した分を、作り直しても消えないように）
+    _ov = json.load(open(os.path.join(H, 'tk_src_override.json'), encoding='utf-8'))
+    for q in Q:
+        if q['id'] in _ov: q.update(_ov[q['id']])
     json.dump({'data_version': C.DV, 'questions': Q}, open(os.path.join(H, '..', 'data', 'questions.json'), 'w'), ensure_ascii=False, indent=1)
     print('maps', len(maps), 'stages', len(stages), 'enemies', len(enemies), 'questions', len(Q))
 
